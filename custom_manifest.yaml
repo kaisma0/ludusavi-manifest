@@ -11810,7 +11810,13 @@ $1 Ride:
       - save
       when:
       - os: windows
-    <winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs:
+    <winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/Settings:
+      tags:
+      - config
+      when:
+      - os: windows
+        store: microsoft
+    <winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs/<storeUserId>:
       tags:
       - save
       when:
@@ -56023,6 +56029,7 @@ Am I Nima:
     lutris: am-i-nima
     steamExtra:
     - 3317110
+    - 5481970
   installDir:
     Am I Nima: {}
   launch:
@@ -94711,6 +94718,19 @@ Australia Did It:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/Team Australia/Australia did it/Saves/*.json:
+      when:
+      - store: steam
+    <winLocalAppData>/Team Australia/Australia did it/Saves/*.json.bak:
+      when:
+      - store: steam
+  installDir:
+    Australia did it: {}
+  launch:
+    <base>/Australia did it.exe:
+    - when:
+      - os: windows
+        store: steam
   steam:
     id: 2396130
 Australian Football Coach:
@@ -236884,7 +236904,6 @@ Command & Conquer Remastered Collection:
     id: 2229850
 'Command & Conquer: Red Alert 3':
   cloud:
-    origin: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_17480.bin:
@@ -236897,21 +236916,27 @@ Command & Conquer Remastered Collection:
       - save
       when:
       - store: steam
-    <home>/Saved Games/Red Alert 3:
+    <home>/Saved Games/Red Alert 3/<storeUserId>:
       tags:
       - save
       when:
       - os: windows
+      - os: windows
+        store: steam
     <winAppData>/Red Alert 3/Profiles/<storeUserId>:
       tags:
       - config
       when:
       - os: windows
+      - os: windows
+        store: steam
     <winDocuments>/Red Alert 3/Profiles/<storeUserId>:
       tags:
       - save
       when:
       - os: windows
+      - os: windows
+        store: steam
   id:
     lutris: command-and-conquer-red-alert-3
   installDir:
@@ -483058,6 +483083,11 @@ Getting Over It with Bennett Foddy:
       - bit: 64
         os: windows
         store: steam
+    - arguments: -force-d3d11
+      when:
+      - bit: 64
+        os: windows
+        store: steam
     <base>/GettingOverIt.x86_64:
     - when:
       - bit: 64
@@ -662567,10 +662597,16 @@ Legoland:
       - save
       when:
       - store: steam
-    <winDocuments>/Semisoft/Legrand Legacy/**/*.gd:
+    <winDocuments>/Semisoft/Legrand Legacy/Save */Save.gd:
+      tags:
+      - save
       when:
       - os: windows
-        store: steam
+    <winDocuments>/Semisoft/Legrand Legacy/Setting/GameSetting.gd:
+      tags:
+      - config
+      when:
+      - os: windows
   gog:
     id: 1335936125
   installDir:
@@ -915367,6 +915403,38 @@ Quiet Godo:
         store: steam
   steam:
     id: 1455380
+Quiet Rehabilitation:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1420310.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1420310.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/qr/save/*.*:
+      when:
+      - store: steam
+  installDir:
+    Quiet Rehabilitation: {}
+  launch:
+    <base>/hl2.exe:
+    - arguments: -steam -game qr
+      when:
+      - os: windows
+        store: steam
+    <base>/hl2.sh:
+    - arguments: -steam -game qr
+      when:
+      - os: linux
+        store: steam
+  steam:
+    id: 1420310
 Quiet Sleep:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1061240.bin:
@@ -962536,17 +962604,17 @@ Robinson's Requiem:
     id: 579820
 Roblox:
   files:
-    <winLocalAppData>/Packages/ROBLOXCORPORATION.ROBLOX_55nm5eh3cm0pr/LocalState/GlobalBasicSettings_13.xml:
-      tags:
-      - config
-      when:
-      - os: windows
-        store: microsoft
     <winLocalAppData>/Roblox/GlobalBasicSettings_13.xml:
       tags:
       - config
       when:
       - os: windows
+    <winLocalAppData>/RobloxPCGDK/GlobalBasicSettings_13.xml:
+      tags:
+      - config
+      when:
+      - os: windows
+        store: microsoft
   id:
     lutris: roblox
 Robo Boop:
@@ -1002995,6 +1003063,18 @@ Seals of the Bygone:
       - os: windows
   id:
     lutris: search-and-rescue-vietnam-med-evac
+Search and Rescue 2:
+  files:
+    <base>/dat:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/saves:
+      tags:
+      - save
+      when:
+      - os: windows
 Search and Rescue 3:
   files:
     <base>/dat:
@@ -1059826,7 +1059906,7 @@ Sonic Rumble Party:
       when:
       - os: windows
   id:
-    lutris: sonic-rumble
+    lutris: sonic-rumble-party
   installDir:
     SonicRumble: {}
   launch:
@@ -1095857,6 +1095937,7 @@ Starship Troopers - Terran Command:
       when:
       - os: windows
   id:
+    lutris: starship-troopers-extermination
     steamExtra:
     - 3205210
     - 3205220
@@ -1095911,6 +1095992,7 @@ Starship Troopers - Terran Command:
     - 1418607390
     - 1649592488
     - 1762634820
+    lutris: starship-troopers-terran-command
     steamExtra:
     - 1753940
     - 2139990
@@ -1095956,6 +1096038,8 @@ Starship Troopers - Terran Command:
       - os: windows
   gog:
     id: 1766747976
+  id:
+    lutris: starship-troopers-ultimate-bug-war
   installDir:
     StarshipTroopers_UltimateBugWar: {}
   launch:
@@ -1129685,6 +1129769,11 @@ Supercharged Robot VULKAISER:
         store: steam
   steam:
     id: 349680
+Supercross Kings:
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/The Dawn Interactive/Supercross Kings/1.00:
+      tags:
+      - config
 Superdimension Neptune VS Sega Hard Girls:
   cloud:
     steam: true
@@ -1245598,6 +1245687,9 @@ Thymesia:
     - 1767174291
     - 2064196756
     lutris: thymesia
+    steamExtra:
+    - 2117330
+    - 2118360
   installDir:
     Thymesia: {}
   launch:
