@@ -61214,12 +61214,6 @@ Ancestors Legacy:
     - 1470650389
   installDir:
     Ancestors The Humankind Odyssey: {}
-  launch:
-    <base>/Ancestors/Binaries/Win64/Ancestors-Win64-Shipping.exe:
-    - when:
-      - bit: 64
-        os: windows
-        store: steam
   steam:
     id: 536270
 Ancestory:
@@ -94696,6 +94690,8 @@ Austin Cooper S Racing:
       when:
       - os: windows
 Austin Powers Pinball:
+  id:
+    lutris: austin-powers-pinball
   registry:
     HKEY_LOCAL_MACHINE/SOFTWARE/Wildfire Studios/Austin Powers Pinball:
       tags:
@@ -185240,6 +185236,7 @@ Call of Duty Black Ops Cold War:
       when:
       - store: steam
   id:
+    lutris: call-of-duty-modern-warfare-remastered
     steamExtra:
     - 393100
   installDir:
@@ -236904,6 +236901,7 @@ Command & Conquer Remastered Collection:
     id: 2229850
 'Command & Conquer: Red Alert 3':
   cloud:
+    origin: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_17480.bin:
@@ -236916,27 +236914,21 @@ Command & Conquer Remastered Collection:
       - save
       when:
       - store: steam
-    <home>/Saved Games/Red Alert 3/<storeUserId>:
+    <home>/Saved Games/Red Alert 3:
       tags:
       - save
       when:
       - os: windows
-      - os: windows
-        store: steam
     <winAppData>/Red Alert 3/Profiles/<storeUserId>:
       tags:
       - config
       when:
       - os: windows
-      - os: windows
-        store: steam
     <winDocuments>/Red Alert 3/Profiles/<storeUserId>:
       tags:
       - save
       when:
       - os: windows
-      - os: windows
-        store: steam
   id:
     lutris: command-and-conquer-red-alert-3
   installDir:
@@ -247335,6 +247327,22 @@ Cosmic Sugar VR:
     Cosmic Sugar VR: {}
   steam:
     id: 559010
+Cosmic Supremacy:
+  files:
+    <base>/data/saves:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winLocalAppData>/CosmicSupremacyResurgence:
+      tags:
+      - save
+      when:
+      - os: windows
+  registry:
+    HKEY_CURRENT_USER/Software/CosmicSupremacy:
+      tags:
+      - config
 Cosmic Top Secret:
   cloud:
     steam: true
@@ -439100,6 +439108,10 @@ Flashback 2:
     <base>/FB2.exe:
     - when:
       - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Microids/Flashback 2:
+      tags:
+      - config
   steam:
     id: 2008420
 Flashing Lights - Police Fire EMS:
@@ -895258,6 +895270,8 @@ Pro Pinball Ultra:
       - save
       when:
       - store: steam
+  id:
+    lutris: pro-pinball-ultra
   installDir:
     Pro Pinball Ultra: {}
   launch:
@@ -895286,12 +895300,18 @@ Pro Pinball Ultra:
 'Pro Pinball: Big Race USA':
   gog:
     id: 1207658735
+  id:
+    lutris: pro-pinball-big-race-usa
 'Pro Pinball: Fantastic Journey':
   gog:
     id: 1207658736
+  id:
+    lutris: pro-pinball-fantastic-journey
 'Pro Pinball: Timeshock!':
   gog:
     id: 1207658737
+  id:
+    lutris: pro-pinball-timeshock
 Pro Rally 2001:
   files:
     <base>/Data/Save:
@@ -947277,6 +947297,8 @@ Restaurant Empire II:
       - os: windows
   gog:
     id: 1489865307
+  id:
+    lutris: restaurant-empire-ii
   installDir:
     Restaurant Empire 2: {}
   launch:
@@ -975818,6 +975840,29 @@ Ruine:
         store: steam
   steam:
     id: 1276790
+Ruined Nurse:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2785280.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2785280.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  installDir:
+    Ruined Nurse: {}
+  launch:
+    <base>/RuinedNurse.exe:
+    - when:
+      - os: windows
+        store: steam
+  steam:
+    id: 2785280
 Ruiner:
   cloud:
     epic: true
@@ -1031987,6 +1032032,11 @@ Silkbulb test:
     lutris: silkbulb-test
   steam:
     id: 2468250
+Silkolene Honda Motocross GP:
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/The Dawn Interactive/Sikolene Honda Motocross GP/1.00:
+      tags:
+      - config
 Silly Polly Beast:
   cloud:
     steam: true
@@ -1190589,13 +1190639,15 @@ The Golf Club VR:
     The Golf Club VR: {}
   steam:
     id: 489600
-'The Golf Pro 2: Wentworth Edition':
+The Golf Pro 2:
   files:
     <base>/saved:
       tags:
       - save
       when:
       - os: windows
+'The Golf Pro 2: Wentworth Edition':
+  alias: The Golf Pro 2
 The Good Life:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_293340.bin:
