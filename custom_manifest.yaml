@@ -14523,6 +14523,34 @@ A Game About Digging A Hole:
     A Game About Digging A Hole: {}
   steam:
     id: 3244220
+"A Game About Digging A Hole\u2122 Together":
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4018610.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4018610.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winLocalAppData>/A Game About Digging A Hole Together/Saved/SaveGames/*.sav:
+      when:
+      - os: windows
+        store: steam
+      - os: linux
+        store: steam
+  installDir:
+    GRB: {}
+  launch:
+    <base>/GRB.exe:
+    - when:
+      - store: steam
+  steam:
+    id: 4018610
 A Game For You, Josh:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1035260.bin:
@@ -77992,6 +78020,29 @@ Arkhelom 3D:
         store: steam
   steam:
     id: 373670
+Arkheron:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3333850.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3333850.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  installDir:
+    Arkheron: {}
+  launch:
+    <base>/arkheron-launcher.exe:
+    - arguments: -platform=steam
+      when:
+      - bit: 64
+        os: windows
+        store: steam
+  steam:
+    id: 3333850
 'Arknights: Endfield':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4732690.bin:
@@ -167101,6 +167152,22 @@ Breathing Fear:
       - store: steam
   steam:
     id: 535400
+Breathless:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5685410.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5685410.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5685410
 Breed:
   files:
     <base>/Breed.Cfg:
@@ -324200,6 +324267,47 @@ Dirt Town:
       - save
       when:
       - store: steam
+    <home>/Library/Application Support/Dirt Town/<storeUserId>/player/**/*.toml:
+      when:
+      - store: steam
+    <home>/Library/Application Support/Dirt Town/<storeUserId>/saves/*.save:
+      when:
+      - store: steam
+    <home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.toml:
+      when:
+      - store: steam
+    <home>/Library/Application Support/Dirt Town/<storeUserId>/workshop/**/*.toml:
+      when:
+      - store: steam
+    <winAppData>/Dirt Town/<storeUserId>/player/**/*.toml:
+      when:
+      - os: windows
+        store: steam
+    <winAppData>/Dirt Town/<storeUserId>/saves/*.save:
+      when:
+      - os: windows
+        store: steam
+    <winAppData>/Dirt Town/<storeUserId>/sites/**/*.toml:
+      when:
+      - os: windows
+        store: steam
+    <winAppData>/Dirt Town/<storeUserId>/workshop/**/*.toml:
+      when:
+      - os: windows
+        store: steam
+  installDir:
+    Dirt Town: {}
+  launch:
+    <base>/Dirt Town:
+    - when:
+      - bit: 64
+        os: mac
+        store: steam
+    <base>/dirttown.exe:
+    - when:
+      - bit: 64
+        os: windows
+        store: steam
   steam:
     id: 5275590
 Dirty Bomb:
@@ -356713,6 +356821,31 @@ Dummy!:
         store: steam
   steam:
     id: 754480
+Dumpster Gang:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2870790.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2870790.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winLocalAppData>/RaccoonGame/Saved/SaveGames/<storeUserId>/*.sav:
+      when:
+      - store: steam
+  installDir:
+    Dumpster Gang: {}
+  launch:
+    <base>/RaccoonGame/Binaries/Win64/RaccoonGame-Win64-Shipping.exe:
+    - when:
+      - store: steam
+  steam:
+    id: 2870790
 Dumpy & Bumpy:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1631500.bin:
@@ -457859,6 +457992,28 @@ FreeStyle Football:
         store: steam
   steam:
     id: 568810
+FreeStyle Football 2:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4004820.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4004820.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  installDir:
+    Freestyle Football 2: {}
+  launch:
+    <base>/fsf2.exe:
+    - when:
+      - bit: 64
+        os: windows
+        store: steam
+  steam:
+    id: 4004820
 Freebie:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_487220.bin:
@@ -934192,12 +934347,12 @@ Realpolitiks:
   installDir:
     Realpolitiks: {}
   launch:
-    <base>/launcher-ia32.exe:
+    <base>/Realpolitiks.exe:
     - when:
       - bit: 32
         os: windows
         store: steam
-    <base>/launcher-x64.exe:
+    <base>/SalientLauncher.exe:
     - when:
       - bit: 64
         os: windows
@@ -1334471,6 +1334626,8 @@ Wally and the FANTASTIC PREDATORS:
       when:
       - os: windows
 Waltz and Jam:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2686570.bin:
       tags:
@@ -1334482,9 +1334639,11 @@ Waltz and Jam:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<storeUserId>/**/*.*:
+    <home>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<storeUserId>:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
   id:
     lutris: waltz-and-jam
     steamExtra:
@@ -1334497,6 +1334656,10 @@ Waltz and Jam:
     <base>/WaltzAndJam.exe:
     - when:
       - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Flyway Games/WaltzAndJam:
+      tags:
+      - config
   steam:
     id: 2686570
 Waltz of the Wizard:
