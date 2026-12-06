@@ -12816,6 +12816,64 @@ A Bird Story:
         store: steam
   steam:
     id: 327410
+A Bird Story (16:9 remaster):
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_327410.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_327410.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Serenity Forge/A Bird Story/UserSettings.dat:
+      tags:
+      - config
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/Serenity Forge/A Bird Story/s*.dat:
+      tags:
+      - save
+      when:
+      - os: windows
+  id:
+    steamExtra:
+    - 328230
+  installDir:
+    A Bird Story: {}
+  launch:
+    <base>/A Bird Story (SerenityForge)/A Bird Story.exe:
+    - when:
+      - os: windows
+        store: steam
+    <base>/A Bird Story.app/Contents/MacOS/steamshim_parent:
+    - arguments: A\ Bird\ Story.app/Contents/MacOS/mkxp --enableReset=false
+      when:
+      - os: mac
+        store: steam
+    <base>/A Bird Story/A Bird Story.exe:
+    - when:
+      - os: windows
+        store: steam
+      workingDir: <base>/A Bird Story
+    <base>/ABirdStory.amd64:
+    - arguments: --enableReset=false
+      when:
+      - bit: 64
+        os: linux
+        store: steam
+    <base>/ABirdStory.x86:
+    - arguments: --enableReset=false
+      when:
+      - bit: 32
+        os: linux
+        store: steam
+  steam:
+    id: 327410
 A Blind Legend:
   cloud:
     steam: true
@@ -63238,9 +63296,69 @@ Angelo Skate Away:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj:
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj.bak:
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/sbscore.json:
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/sbscore.json.bak:
+      when:
+      - store: steam
+    <home>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj:
+      when:
+      - os: mac
+        store: steam
+    <home>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj.bak:
+      when:
+      - os: mac
+        store: steam
+    <home>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/sbscore.json:
+      when:
+      - os: mac
+        store: steam
+    <home>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/sbscore.json.bak:
+      when:
+      - os: mac
+        store: steam
+    <xdgConfig>/unity3d/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj:
+      when:
+      - os: linux
+        store: steam
+    <xdgConfig>/unity3d/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj.bak:
+      when:
+      - os: linux
+        store: steam
+    <xdgConfig>/unity3d/Specialbit Studio/Angelo and Deemon 2/sbscore.json:
+      when:
+      - os: linux
+        store: steam
+    <xdgConfig>/unity3d/Specialbit Studio/Angelo and Deemon 2/sbscore.json.bak:
+      when:
+      - os: linux
+        store: steam
   id:
     steamExtra:
     - 3770200
+  installDir:
+    Angelo and Deemon 2 Too Hell of a Quest: {}
+  launch:
+    <base>/Angelo and Deemon 2.app:
+    - when:
+      - os: mac
+        store: steam
+    <base>/Angelo and Deemon 2.exe:
+    - when:
+      - os: windows
+        store: steam
+    <base>/Angelo and Deemon 2.x86_64:
+    - when:
+      - bit: 64
+        os: linux
+        store: steam
   steam:
     id: 2932720
 'Angelo and Deemon: One Hell of a Quest':
@@ -128221,6 +128339,17 @@ Berserk B.I.T.S:
       tags:
       - save
       when:
+      - store: steam
+    <winLocalAppData>/Berserk_B_I_T_S:
+      tags:
+      - save
+      when:
+      - os: windows
+  installDir:
+    Berserk_B_I_T_S: {}
+  launch:
+    <base>/Berserk B.I.T.S.exe:
+    - when:
       - store: steam
   steam:
     id: 2348540
@@ -538227,6 +538356,8 @@ Hellbound:
       when:
       - os: windows
 'Hellboy: Web of Wyrd':
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2160480.bin:
       tags:
@@ -538238,9 +538369,11 @@ Hellbound:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/UpstreamArcade/Hellboy/<storeUserId>:
+    <winLocalAppData>Low/UpstreamArcade/Hellboy/<storeUserId>:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
   installDir:
     Hellboy Web of Wyrd: {}
   launch:
@@ -576749,10 +576882,11 @@ I Misteri di Maggia:
       - save
       when:
       - store: steam
-    <winDocuments>/Savegames/I Misteri di Maggia/*.sav:
+    <winDocuments>/Savegames/I Misteri di Maggia:
+      tags:
+      - config
       when:
       - os: windows
-        store: steam
   installDir:
     I Misteri di Maggia: {}
   launch:
@@ -908762,9 +908896,11 @@ Puzzle Bobble Everybubble!:
       - save
       when:
       - store: steam
-    <base>/PuzzleBobble EveryBubble_Data/SaveData:
+    <base>/PBEB/PuzzleBobble EveryBubble_Data/SaveData:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
   installDir:
     PBEB: {}
   launch:
@@ -930224,11 +930360,15 @@ Rayman Legends Retold:
       - store: steam
     <root>/savegames/<storeUserId>/5731:
       tags:
-      - config
       - save
       when:
       - os: windows
         store: uplay
+    <winAppData>/Roaming/RaymanLegendsRetold/Persistent/graphic settings.cfg:
+      tags:
+      - config
+      when:
+      - os: windows
   installDir:
     Rayman Legends Retold: {}
   launch:
@@ -1090830,6 +1090970,8 @@ Star Trucker:
   steam:
     id: 2380050
 Star Valor:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_833360.bin:
       tags:
@@ -1110616,6 +1110758,20 @@ Street Warriors Online:
         store: steam
   steam:
     id: 417910
+Street Witch:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5406070.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5406070.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5406070
 Street of Sanctuary VR:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_569390.bin:
