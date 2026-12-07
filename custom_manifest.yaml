@@ -36451,6 +36451,41 @@ Aesthetic Melody:
         store: steam
   steam:
     id: 618360
+Aeterna Lucis:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2710920.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2710920.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Aeternum Game Studios/Aeterna Lucis/global:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  id:
+    lutris: aeterna-lucis
+    steamExtra:
+    - 3774290
+    - 5202680
+  installDir:
+    Aeterna Lucis: {}
+  launch:
+    <base>/Aeterna Lucis.exe:
+    - when:
+      - bit: 64
+        os: windows
+        store: steam
+  steam:
+    id: 2710920
 Aeterna Noctis:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1517970.bin:
@@ -47923,6 +47958,8 @@ Alekhine's Gun:
       - os: windows
   gog:
     id: 1242327312
+  id:
+    lutris: alekhines-gun
   installDir:
     Alekhine's Gun: {}
   launch:
@@ -51966,6 +52003,7 @@ Alisa:
     <home>/.config/unity3d/CasperCroes/Alisa:
       tags:
       - config
+      - save
       when:
       - os: linux
     <home>/AppData/LocalLow/CasperCroes/Alisa:
@@ -93632,6 +93670,8 @@ Attack on Titan 2:
   steam:
     id: 601050
 Attack on Titan 3:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2916700.bin:
       tags:
@@ -93643,30 +93683,12 @@ Attack on Titan 3:
       - save
       when:
       - store: steam
-    <winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/AUTOSAVE/**/*.bin:
+    <winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>:
+      tags:
+      - config
+      - save
       when:
       - os: windows
-        store: steam
-    <winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/COMMONSAVE/**/*.bin:
-      when:
-      - os: windows
-        store: steam
-    <winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA1/**/*.bin:
-      when:
-      - os: windows
-        store: steam
-    <winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA2/**/*.bin:
-      when:
-      - os: windows
-        store: steam
-    <winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA3/**/*.bin:
-      when:
-      - os: windows
-        store: steam
-    <winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA4/**/*.bin:
-      when:
-      - os: windows
-        store: steam
   id:
     lutris: attack-on-titan-3
   installDir:
@@ -107411,6 +107433,11 @@ Baldi's Basics Plus:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/Basically Games/Baldi's Basics Plus:
+      tags:
+      - save
+      when:
+      - os: windows
   installDir:
     Baldi's Basics Plus: {}
   launch:
@@ -107428,6 +107455,10 @@ Baldi's Basics Plus:
       - bit: 64
         os: linux
         store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Basically Games/Baldi's Basics Plus:
+      tags:
+      - config
   steam:
     id: 1275890
 Baldina's Basis in Education Literary Grammar:
@@ -259548,6 +259579,15 @@ Crongdor the Barbarian:
   gog:
     id: 1546068368
   id:
+    gogExtra:
+    - 1352382661
+    - 1457121381
+    - 1584580583
+    - 1681559682
+    - 1929077231
+    - 1986041047
+    - 2069960954
+    - 2123282476
     lutris: cronos-the-new-dawn
     steamExtra:
     - 3748510
@@ -324402,6 +324442,12 @@ Dirt Town:
     <home>/Library/Application Support/Dirt Town/<storeUserId>/saves/*.save:
       when:
       - store: steam
+    <home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.csv:
+      when:
+      - store: steam
+    <home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.png:
+      when:
+      - store: steam
     <home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.toml:
       when:
       - store: steam
@@ -324416,6 +324462,14 @@ Dirt Town:
       when:
       - os: windows
         store: steam
+    <winAppData>/Dirt Town/<storeUserId>/sites/**/*.csv:
+      when:
+      - os: windows
+        store: steam
+    <winAppData>/Dirt Town/<storeUserId>/sites/**/*.png:
+      when:
+      - os: windows
+        store: steam
     <winAppData>/Dirt Town/<storeUserId>/sites/**/*.toml:
       when:
       - os: windows
@@ -324424,6 +324478,8 @@ Dirt Town:
       when:
       - os: windows
         store: steam
+  id:
+    lutris: dirt-town
   installDir:
     Dirt Town: {}
   launch:
@@ -437651,17 +437707,18 @@ Fistful of Frags:
   installDir:
     Fistful of Frags: {}
   launch:
-    <base>/sdk/hl2.exe:
-    - arguments: -steam -game ../fof
-      when:
-      - os: windows
-        store: steam
     <base>/sdk/hl2.sh:
     - arguments: -steam -game ../fof
       when:
-      - os: mac
+      - bit: 64
+        os: linux
         store: steam
-      - os: linux
+      workingDir: <base>/sdk
+    <base>/sdk/hl2_win64.exe:
+    - arguments: -steam -game ../fof
+      when:
+      - bit: 64
+        os: windows
         store: steam
   steam:
     id: 265630
@@ -1091045,6 +1091102,46 @@ Star Vikings Forever:
       - config
   steam:
     id: 488960
+Star Vortex:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2098160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2098160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/Players:
+      tags:
+      - save
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/RewiredSaveData*.json:
+      tags:
+      - config
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/main.profile:
+      tags:
+      - config
+      when:
+      - os: windows
+  id:
+    steamExtra:
+    - 2675890
+  installDir:
+    Star Vortex: {}
+  launch:
+    <base>/Star Vortex.exe:
+    - when:
+      - store: steam
+  steam:
+    id: 2098160
 Star Waker:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_693090.bin:
@@ -1248304,7 +1248401,7 @@ Tiger Woods PGA Tour 2003:
       - config
 Tiger Woods PGA Tour 2004:
   files:
-    <winDocuments>/Tiger Woods PGA TOUR 2004/Save:
+    <winDocuments>/Tiger Woods PGA TOUR 2004:
       tags:
       - save
       when:
