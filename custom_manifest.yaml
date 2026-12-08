@@ -323662,17 +323662,7 @@ Dinolords:
   steam:
     id: 2587620
 Dinosaur:
-  files:
-    <base>/GameData/SaveGame:
-      tags:
-      - save
-      when:
-      - os: windows
-    <winDir>/UbiSoft/ubi.ini:
-      tags:
-      - config
-      when:
-      - os: windows
+  alias: Disney's Dinosaur
 Dinosaur Adventure 3-D:
   cloud:
     steam: true
@@ -327165,7 +327155,17 @@ Disney's Chicken Little:
   steam:
     id: 338300
 Disney's Dinosaur:
-  alias: Dinosaur
+  files:
+    <base>/GameData/SaveGame:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winDir>/UbiSoft/ubi.ini:
+      tags:
+      - config
+      when:
+      - os: windows
 Disney's Dinosaur Activity Center:
   files:
     <base>/Saved:
@@ -644467,6 +644467,49 @@ Kritika Online:
         store: steam
   steam:
     id: 439350
+Kritsana:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5089240.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5089240.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/Library/Application Support/Godot/app_userdata/Kritsana:
+      tags:
+      - config
+      - save
+      when:
+      - os: mac
+    <winAppData>/Godot/app_userdata/Kritsana:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  id:
+    steamExtra:
+    - 5129570
+  installDir:
+    Kritsana: {}
+  launch:
+    <base>/Kritsana.app/Contents/MacOS/Kritsana:
+    - when:
+      - os: mac
+        store: steam
+    <base>/kritsana.exe:
+    - when:
+      - bit: 64
+        os: windows
+        store: steam
+  steam:
+    id: 5089240
 Krog Wars:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_457940.bin:
@@ -715197,6 +715240,20 @@ Marvel's Guardians of the Galaxy:
         store: steam
   steam:
     id: 579950
+Marvel's Iron Man:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2494670.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2494670.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 2494670
 Marvel's Midnight Suns:
   cloud:
     epic: true
@@ -756165,7 +756222,17 @@ Moofa:
       - config
       when:
       - os: mac
+  gog:
+    id: 1654837104
   id:
+    gogExtra:
+    - 1116115944
+    - 1268987493
+    - 1341862846
+    - 1493214239
+    - 1515045328
+    - 1825637596
+    - 2053478923
     lutris: moomintroll-winters-warmth
     steamExtra:
     - 4331970
@@ -767031,10 +767098,36 @@ Muri:
       - save
       when:
       - store: steam
+    <home>/.config/unity3d/Speldosa Interactive/MuriWildwoods/save_*.json:
+      when:
+      - os: linux
+        store: steam
+    <home>/.config/unity3d/Speldosa Interactive/MuriWildwoods/save_*.json.bak:
+      when:
+      - os: linux
+        store: steam
+    <home>/AppData/LocalLow/Speldosa Interactive/MuriWildwoods/**/save_*.json:
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Speldosa Interactive/MuriWildwoods/**/save_*.json.bak:
+      when:
+      - store: steam
   id:
     lutris: muri-wildwoods
     steamExtra:
     - 4159740
+    - 5533790
+  installDir:
+    MuriWildwoods: {}
+  launch:
+    <base>/MuriWildwoods.exe:
+    - when:
+      - os: windows
+        store: steam
+    <base>/MuriWildwoods.x86_64:
+    - when:
+      - os: linux
+        store: steam
   steam:
     id: 3284200
 Murica:
@@ -857034,6 +857127,18 @@ Pear Quest:
         store: steam
   steam:
     id: 1134630
+'Pearl Harbor: Defend the Fleet':
+  files:
+    <base>/config.dat:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/highscores.dat:
+      tags:
+      - save
+      when:
+      - os: windows
 'Pearl Harbor: Zero Hour':
   files:
     <base>/Save:
@@ -956616,6 +956721,7 @@ Rifter:
     id: 625740
 Rig 'n' Roll:
   cloud:
+    gog: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_46370.bin:
@@ -956638,6 +956744,11 @@ Rig 'n' Roll:
       - config
       when:
       - os: windows
+  gog:
+    id: 1264447218
+  id:
+    steamExtra:
+    - 5568300
   installDir:
     Rig n Roll: {}
   launch:
@@ -1017169,6 +1017280,25 @@ Shadows of the Afterland:
       - store: steam
   steam:
     id: 2535440
+Shadows of the Dungeon:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5213750.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5213750.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    steamExtra:
+    - 5233210
+  steam:
+    id: 5213750
 Shadows of the Lost:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_3107020.bin:
@@ -1302321,9 +1302451,20 @@ Unharvest:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/SkorpionDev/Unharvest/save.json:
+      when:
+      - os: windows
+        store: steam
   id:
     steamExtra:
     - 5165160
+  installDir:
+    Unharvest: {}
+  launch:
+    <base>/Unharvest.exe:
+    - when:
+      - os: windows
+        store: steam
   steam:
     id: 5138990
 Unheard:
@@ -1351940,19 +1352081,10 @@ Well Dweller:
       when:
       - store: steam
     <winLocalAppData>/WellDweller:
-      when:
-      - store: steam
-    <winLocalAppData>/WellDweller/*.sav:
+      tags:
+      - save
       when:
       - os: windows
-        store: steam
-    <xdgConfig>/WellDweller:
-      when:
-      - os: linux
-        store: steam
-    <xdgConfig>/WellDweller/**/*.sav:
-      when:
-      - store: steam
   gog:
     id: 1571381382
   id:
@@ -1358795,6 +1358927,7 @@ Wigged Out:
 Wigmund. The Return of the Hidden Knights:
   cloud:
     gog: true
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1164690.bin:
       tags:
