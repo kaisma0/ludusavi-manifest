@@ -383759,7 +383759,7 @@ Empulse:
   installDir:
     EMPULSE: {}
   launch:
-    <base>/launcher.exe:
+    <base>/Orion/Binaries/Win64/Orion-Win64-Shipping.exe:
     - when:
       - store: steam
   steam:
@@ -430726,9 +430726,11 @@ Figment:
     gogExtra:
     - 1195169485
     - 1435812428
+    lutris: figment-2-creed-valley
     steamExtra:
     - 1308710
     - 1502260
+    - 2356900
   installDir:
     Figment 2: {}
   launch:
@@ -516364,8 +516366,20 @@ Guns of Eschaton:
       - save
       when:
       - store: steam
+    <winLocalAppData>/DG/Saved/SaveGames/*.sav:
+      when:
+      - store: steam
   id:
     lutris: guns-of-eschaton
+    steamExtra:
+    - 4876450
+  installDir:
+    GunsOfEschaton: {}
+  launch:
+    <base>/GunsOfEschaton.exe:
+    - when:
+      - os: windows
+        store: steam
   steam:
     id: 3734220
 Guns of Icarus Alliance:
@@ -557433,7 +557447,7 @@ Hogwarts Legacy:
       - config
       when:
       - os: windows
-    <winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>:
+    <winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>/*:
       tags:
       - save
       when:
@@ -763491,6 +763505,26 @@ Moysenland:
         store: steam
   steam:
     id: 1148110
+'Mozart: The Conspirators of Prague':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2116930.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2116930.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  installDir:
+    Mozart Requiem: {}
+  launch:
+    <base>/Mozart Requiem.exe:
+    - when:
+      - store: steam
+  steam:
+    id: 2116930
 "Mo\xE9kuri: Adorable + Tactical SRPG":
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_529160.bin:
@@ -797443,6 +797477,20 @@ Nickelodeon All-Star Brawl 2:
       - store: steam
   steam:
     id: 2017080
+Nickelodeon Cozy Adventures:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3960570.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3960570.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 3960570
 Nickelodeon Extreme Tennis Next!:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4111390.bin:
@@ -863227,12 +863275,7 @@ Phantom Fury:
       - save
       when:
       - store: steam
-    <winLocalAppData>/Phoenix/Saved/Config:
-      tags:
-      - config
-      when:
-      - os: windows
-    <winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>:
+    <winLocalAppData>/Phoenix/Saved/SaveGames/*.sav:
       tags:
       - save
       when:
@@ -959961,6 +960004,8 @@ Risk II:
       - save
       when:
       - os: windows
+  id:
+    lutris: risk-ii
   installDir:
     Risk 2: {}
   launch:
@@ -1017294,6 +1017339,26 @@ Shadows of the Dungeon:
       - save
       when:
       - store: steam
+    <base>/Config/user_settings.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/Saves:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/override.cfg:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/shortcuts.ini:
+      tags:
+      - config
+      when:
+      - os: windows
   id:
     steamExtra:
     - 5233210
@@ -1048987,6 +1049052,26 @@ Smashing Bottles:
         store: steam
   steam:
     id: 4637870
+Smashing Toys:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_26710.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_26710.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  installDir:
+    SmashingToys: {}
+  launch:
+    <base>/SmashingToys.exe:
+    - when:
+      - store: steam
+  steam:
+    id: 26710
 Smashing the Battle:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_467930.bin:
@@ -1101454,6 +1101539,13 @@ Steel Fury Kharkov 1942:
         store: steam
   steam:
     id: 1351450
+Steel Giants:
+  files:
+    <base>/Game/autoexec.cfg:
+      tags:
+      - config
+      when:
+      - os: windows
 Steel Hunters:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1691340.bin:
@@ -1121814,6 +1121906,11 @@ Super Battle Golf:
       - save
       when:
       - store: steam
+    <home>/.config/unity3d/Brimstone/Super Battle Golf:
+      tags:
+      - config
+      when:
+      - os: linux
     <home>/AppData/LocalLow/Brimstone/Super Battle Golf:
       tags:
       - config
@@ -1121828,6 +1121925,11 @@ Super Battle Golf:
     - when:
       - bit: 64
         os: windows
+        store: steam
+    <base>/Super Battle Golf.x86_64:
+    - when:
+      - bit: 64
+        os: linux
         store: steam
   steam:
     id: 4069520
@@ -1126792,6 +1126894,20 @@ Super Monday Night Combat:
       - store: steam
   steam:
     id: 104700
+Super Money Ring:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3899880.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3899880.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 3899880
 Super Monkey:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1142460.bin:
@@ -1217926,11 +1218042,13 @@ The Planet Crafter:
     gogExtra:
     - 1178903637
     - 1274395712
+    - 1937396516
     steamExtra:
     - 1754850
     - 1830840
     - 3142540
     - 4078590
+    - 5478920
   installDir:
     The Planet Crafter: {}
   launch:
@@ -1228800,7 +1228918,7 @@ The Stanley Parable:
       - save
       when:
       - os: linux
-    <xdgConfig>/unity3d/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/perfs:
+    <xdgConfig>/unity3d/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/prefs:
       tags:
       - config
       when:
