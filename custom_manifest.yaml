@@ -1274,6 +1274,21 @@ $1 Ride:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/BATTLE LAB/10 Million Pixels/save/**/*.dat:
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/BATTLE LAB/10 Million Pixels/save/**/*.json:
+      when:
+      - store: steam
+  id:
+    steamExtra:
+    - 5606030
+  installDir:
+    10 Million Pixels: {}
+  launch:
+    <base>/10 Million Pixels.exe:
+    - when:
+      - store: steam
   steam:
     id: 4738100
 10 Minute Barbarian:
@@ -8272,9 +8287,19 @@ $1 Ride:
       - save
       when:
       - store: steam
+    <winLocalAppData>/FourAM/Saved/SaveGames/*.sav:
+      when:
+      - store: steam
   id:
     steamExtra:
     - 4711490
+  installDir:
+    4AM: {}
+  launch:
+    <base>/FourAM.exe:
+    - when:
+      - os: windows
+        store: steam
   steam:
     id: 2537270
 4:LOOP:
@@ -105942,6 +105967,10 @@ Bad Magpie:
       - save
       when:
       - store: steam
+  id:
+    lutris: bad-magpie
+    steamExtra:
+    - 4813640
   steam:
     id: 4278970
 Bad Mojo Redux:
@@ -134709,6 +134738,20 @@ BioShock:
       workingDir: <base>/Builds/Release
   steam:
     id: 7670
+BioShock (2028):
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4029400.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4029400.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4029400
 BioShock 2:
   cloud:
     gog: true
@@ -134893,10 +134936,6 @@ BioShock Infinite:
     <base>/BioShock3.app:
     - when:
       - os: mac
-        store: steam
-    <base>/bioshock:
-    - when:
-      - os: linux
         store: steam
   steam:
     id: 8870
@@ -174603,7 +174642,8 @@ Bugsnax:
       - os: mac
         store: steam
     <base>/Bugsnax.exe:
-    - when:
+    - arguments: novr
+      when:
       - os: windows
         store: steam
   steam:
@@ -180552,6 +180592,20 @@ C15:
         store: steam
   steam:
     id: 1111660
+C2135:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3204570.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3204570.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 3204570
 C2H6O:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_714350.bin:
@@ -186015,7 +186069,7 @@ Call of Juarez:
       - save
       when:
       - os: windows
-    <winLocalAppData>/techland/cojgunslinger/out/Settings/Video.scr:
+    <winLocalAppData>/techland/cojgunslinger/out/Settings:
       tags:
       - config
       when:
@@ -186024,6 +186078,8 @@ Call of Juarez:
     id: 2015389384
   id:
     lutris: call-of-juarez-gunslinger
+    steamExtra:
+    - 222400
   installDir:
     CoJ Gunslinger: {}
   launch:
@@ -244089,7 +244145,8 @@ Control Resonant:
   launch:
     <base>/CONTROLResonant.exe:
     - when:
-      - store: steam
+      - os: windows
+        store: steam
   steam:
     id: 3669870
 Control Room Alpha:
@@ -260457,7 +260514,7 @@ Crosser:
     Crosser: {}
   steam:
     id: 1124510
-Crossfire (That's No Moon):
+Crossfire (2027):
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4687500.bin:
       tags:
@@ -260473,6 +260530,8 @@ Crossfire (That's No Moon):
     lutris: crossfire--8
   steam:
     id: 4687500
+Crossfire (That's No Moon):
+  alias: Crossfire (2027)
 'Crossfire: Dungeons':
   cloud:
     steam: true
@@ -293209,6 +293268,20 @@ Dead Rising Deluxe Remaster:
       - store: steam
   steam:
     id: 2527390
+Dead Rising Wreckoning:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4270810.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4270810.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4270810
 Dead Russia Co-op:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1211640.bin:
@@ -354215,6 +354288,11 @@ Drunken Goddess Reflux:
       - save
       when:
       - os: windows
+    <winLocalAppData>/PUKEY_GODDESS_SHOT_TRICK/Saved/Config/Windows:
+      tags:
+      - config
+      when:
+      - os: windows
   id:
     steamExtra:
     - 5614660
@@ -378394,6 +378472,50 @@ Elements:
     id: 2053196692
   steam:
     id: 1468110
+Elements Destiny:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1635500.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1635500.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/ShrooMoon/Elements Destiny:
+      tags:
+      - config
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/ShrooMoon/Elements Destiny/Savegames:
+      tags:
+      - save
+      when:
+      - os: windows
+  id:
+    lutris: elements-destiny
+    steamExtra:
+    - 5643530
+  installDir:
+    Elements Destiny: {}
+  launch:
+    <base>/Elements Destiny.exe:
+    - arguments: -steam
+      when:
+      - bit: 64
+        os: windows
+        store: steam
+    <base>/ElementsDestiny.x86_64:
+    - arguments: -steam
+      when:
+      - os: linux
+        store: steam
+  steam:
+    id: 1635500
 'Elements II: Hearts of Light':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_448640.bin:
@@ -404862,6 +404984,11 @@ Exodus (2027):
       - store: steam
   id:
     lutris: exodus--5
+    steamExtra:
+    - 5028890
+    - 5028970
+    - 5028980
+    - 5028990
   steam:
     id: 3230960
 'Exodus Wars: Fractured Empire':
@@ -516405,6 +516532,7 @@ Guns of Eschaton:
     lutris: guns-of-eschaton
     steamExtra:
     - 4876450
+    - 5130460
   installDir:
     GunsOfEschaton: {}
   launch:
@@ -594637,6 +594765,22 @@ Injustice 2:
         store: steam
   steam:
     id: 627270
+Injustice 3:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4266320.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4266320.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    lutris: injustice-3
+  steam:
+    id: 4266320
 'Injustice: Gods Among Us':
   cloud:
     steam: true
@@ -606511,6 +606655,20 @@ It Steals:
         store: steam
   steam:
     id: 1349060
+It Takes Another Two:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4377440.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4377440.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4377440
 It Takes Two:
   cloud:
     origin: true
@@ -617191,8 +617349,8 @@ Judas:
   steam:
     id: 581820
 Judas (2023):
-  alias: Judas (upcoming)
-Judas (upcoming):
+  alias: Judas (2027)
+Judas (2027):
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_388860.bin:
       tags:
@@ -617206,6 +617364,8 @@ Judas (upcoming):
       - store: steam
   steam:
     id: 388860
+Judas (upcoming):
+  alias: Judas (2027)
 Judero:
   cloud:
     steam: true
@@ -683264,6 +683424,42 @@ Lost Base Escape:
       - store: steam
   steam:
     id: 578180
+Lost Bitcoin:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5427110.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5427110.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save.json*:
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save_2.json*:
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save_3.json*:
+      when:
+      - store: steam
+  id:
+    lutris: lost-bitcoin
+    steamExtra:
+    - 5520010
+    - 5533180
+  installDir:
+    Lost Bitcoin: {}
+  launch:
+    <base>/Lost Bitcoin.exe:
+    - when:
+      - bit: 64
+        os: windows
+        store: steam
+  steam:
+    id: 5427110
 Lost Borderline:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_837280.bin:
@@ -685253,6 +685449,12 @@ Lost Railway:
       - save
       when:
       - os: windows
+    <winLocalAppData>/Packages/DONTNODEntertainment.ReunionUNI_1t8sv8k1cftdw/SystemAppData/wgs:
+      tags:
+      - save
+      when:
+      - os: windows
+        store: microsoft
   gog:
     id: 1450067114
   id:
@@ -691354,6 +691556,20 @@ Ludwig:
       - store: steam
   steam:
     id: 4027620
+'Lufona: Lior''s Nocturne':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4924600.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4924600.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4924600
 Luftrausers:
   cloud:
     steam: true
@@ -801520,6 +801736,18 @@ Ninja Avenger Dragon Blade:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/CityConnection/Ninja Baseball League-Man Bases Loaded/*.bin:
+      when:
+      - store: steam
+  id:
+    steamExtra:
+    - 5275310
+  installDir:
+    Ninja Baseball League-Man Bases Loaded: {}
+  launch:
+    <base>/NinjaBaseball.exe:
+    - when:
+      - store: steam
   steam:
     id: 3418870
 Ninja Blade:
@@ -823791,6 +824019,22 @@ Onde:
         store: steam
   steam:
     id: 1676910
+"Ondeh Ondeh Kaya\u2019s Tasty Tale":
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4013150.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4013150.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4013150
 One Against the Galaxy:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_755820.bin:
@@ -838931,6 +839175,20 @@ Oval:
     Oval: {}
   steam:
     id: 849670
+Ovates of the Wheel:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5027260.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5027260.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5027260
 Ovens of Hell:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_921550.bin:
@@ -839250,19 +839508,24 @@ Over the Hill:
       when:
       - os: windows
         store: steam
-    <home>/My Games/over the hill/Settings:
-      tags:
-      - config
-      when:
-      - os: linux
     <winDocuments>/My Games/over the hill/Settings:
       tags:
       - config
       when:
       - os: windows
-    <xdgConfig>/unity3d/Funselektor/over the hill:
+    <xdgConfig>/unity3d/Funselektor/over the hill/Steam/<storeUserId>/Saves:
       tags:
       - save
+      when:
+      - os: linux
+    <xdgConfig>/unity3d/Funselektor/over the hill/Steam/<storeUserId>/Settings:
+      tags:
+      - config
+      when:
+      - os: linux
+    <xdgConfig>/unity3d/Funselektor/over the hill/prefs:
+      tags:
+      - config
       when:
       - os: linux
   gog:
@@ -991802,6 +992065,22 @@ Salt and Sacrifice:
         store: steam
   steam:
     id: 1437400
+Salt and Sacrilege:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2784900.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2784900.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 2784900
 Salt and Sanctuary:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_283640.bin:
@@ -1087247,6 +1087526,8 @@ Stage Presence:
   steam:
     id: 391640
 Stage Tour:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4452700.bin:
       tags:
@@ -1087258,6 +1087539,26 @@ Stage Tour:
       - save
       when:
       - store: steam
+    <home>/.config/unity3d/RedOctane Games/Stage Tour/release/save:
+      when:
+      - os: linux
+        store: steam
+    <home>/AppData/LocalLow/RedOctane Games/Stage Tour/release/save:
+      when:
+      - store: steam
+  installDir:
+    STAGE TOUR: {}
+  launch:
+    <base>/StageTour:
+    - when:
+      - bit: 64
+        os: linux
+        store: steam
+    <base>/StageTour.exe:
+    - when:
+      - bit: 64
+        os: windows
+        store: steam
   steam:
     id: 4452700
 Stage of Light:
@@ -1092579,6 +1092880,24 @@ Star Wars Outlaws:
         store: steam
   steam:
     id: 208580
+'Star Wars: Knights of the Old Republic Remake':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2715540.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2715540.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    lutris: star-wars-knights-of-the-old-republic-remake
+  steam:
+    id: 2715540
+"Star Wars: Knights of the Old Republic \u2013 Remake":
+  alias: 'Star Wars: Knights of the Old Republic Remake'
 'Star Wars: Pit Droids':
   files:
     <base>/Pit Droids Options.dat:
@@ -1151220,6 +1151539,20 @@ Tales of a Spymaster:
         store: steam
   steam:
     id: 530110
+Tales of the Abyss Reprise:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2574710.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2574710.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 2574710
 Tales of the Aswang VR:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_969180.bin:
@@ -1152098,6 +1152431,40 @@ Tamashika:
         store: steam
   steam:
     id: 2996080
+'Tamer: King of Dinosaurs':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3026730.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3026730.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winLocalAppData>/Tamer/Saved/SaveGames/*.sav:
+      when:
+      - store: steam
+  id:
+    lutris: tamer-king-of-dinosaurs
+    steamExtra:
+    - 3048320
+    - 4585050
+    - 4712800
+    - 4761220
+    - 4909470
+    - 4909480
+    - 5212530
+    - 5498150
+  installDir:
+    Tamer King of Dinosaurs: {}
+  launch:
+    <base>/Tamer.exe:
+    - when:
+      - store: steam
+  steam:
+    id: 3026730
 Tametsi:
   cloud:
     steam: true
@@ -1195525,6 +1195892,36 @@ The Horologist's Legacy:
         store: steam
   steam:
     id: 957890
+The Horror Of Salazar House:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1405440.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1405440.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Maldo19/The Horror of Salazar House:
+      tags:
+      - save
+      when:
+      - os: windows
+  installDir:
+    The Horror Of Salazar House: {}
+  launch:
+    <base>/The Horror of Salazar House.exe:
+    - when:
+      - os: windows
+        store: steam
+    <base>/The Horror of Salazar House.x86_64:
+    - when:
+      - os: linux
+        store: steam
+  steam:
+    id: 1405440
 The Horror of Secret Experiments:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2293380.bin:
@@ -1226634,6 +1227031,20 @@ The Simpsons Arcade Game:
       - os: windows
   id:
     lutris: the-simpsons-hit-run
+'The Simpsons: Hit & Run (2027)':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4231510.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4231510.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4231510
 'The Simpsons: Virtual Springfield':
   files:
     <base>/SAVE:
@@ -1235618,6 +1236029,8 @@ The Walking Dead Onslaught:
       - os: windows
   gog:
     id: 1432208124
+  id:
+    lutris: the-walking-dead-season-two
   installDir:
     The Walking Dead Season Two: {}
   launch:
@@ -1238409,6 +1238822,24 @@ The Witcher:
         store: steam
   steam:
     id: 292030
+The Witcher 4:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5660540.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5660540.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  gog:
+    id: 1587135163
+  id:
+    lutris: the-witcher-iv
+  steam:
+    id: 5660540
 The Witcher Adventure Game:
   cloud:
     steam: true
@@ -1238448,8 +1238879,7 @@ The Witcher Adventure Game:
   steam:
     id: 303800
 The Witcher IV:
-  id:
-    lutris: the-witcher-iv
+  alias: The Witcher 4
 The Witches' Tea Party:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_594950.bin:
@@ -1253150,6 +1253580,13 @@ Tiny Fortress:
   id:
     steamExtra:
     - 4613880
+  installDir:
+    Tiny Fortress: {}
+  launch:
+    <base>/Tiny Fortress.exe:
+    - when:
+      - os: windows
+        store: steam
   steam:
     id: 4352900
 Tiny Garden:
@@ -1274036,6 +1274473,18 @@ Traiteur:
         store: steam
   steam:
     id: 470170
+Traitors Gate:
+  files:
+    <base>/TGStart.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/saved_games:
+      tags:
+      - save
+      when:
+      - os: windows
 'Traitors Gate 2: Cypher':
   files:
     <base>/save:
@@ -1279210,6 +1279659,12 @@ Trials of Mana:
       when:
       - os: windows
         store: steam
+    <winLocalAppData>/Packages/39EA002F.TOMDF_n746a19ndrrjg/SystemAppData/wgs:
+      tags:
+      - save
+      when:
+      - os: windows
+        store: microsoft
     <winLocalAppData>/Trials of Mana/Saved/Config/WindowsNoEditor:
       tags:
       - config
@@ -1289617,6 +1290072,20 @@ Twin Peaks VR:
     Twin Peaks VR: {}
   steam:
     id: 1081040
+'Twin Peaks: The Game':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3886550.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3886550.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 3886550
 Twin Roads:
   cloud:
     steam: true
@@ -1317953,6 +1318422,20 @@ Veer:
       - config
   steam:
     id: 405530
+Veera:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5474400.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5474400.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5474400
 'Vega Motions: Project Unleashed':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1172790.bin:
@@ -1344238,6 +1344721,20 @@ Warpzone Drifter:
         store: steam
   steam:
     id: 976120
+'Warrants: A Ready or Not Story':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5669760.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5669760.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5669760
 Warrecs:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_895080.bin:
@@ -1346994,6 +1347491,20 @@ Water Planet:
         store: steam
   steam:
     id: 580520
+'Waterful: A Tiny Oasis Builder':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4414110.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4414110.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4414110
 Watergate Xtreme:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_666320.bin:
@@ -1394043,6 +1394554,20 @@ Zero Gunner 2-:
         store: steam
   steam:
     id: 4123660
+Zero Hope:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5309720.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5309720.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5309720
 Zero Hour:
   cloud:
     epic: true
