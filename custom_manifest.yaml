@@ -28440,6 +28440,20 @@ Ace Attorney Investigations Collection:
       - config
   steam:
     id: 2401970
+'Ace Attorney: Next Chapter':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5785190.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5785190.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5785190
 'Ace Combat 7: Skies Unknown':
   cloud:
     steam: true
@@ -77597,6 +77611,23 @@ Arima:
         store: steam
   steam:
     id: 866140
+'Arisen Force: Vonimir':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2359660.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2359660.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    steamExtra:
+    - 3293680
+  steam:
+    id: 2359660
 'Arisen: Chronicles of Var''Nagal':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1101670.bin:
@@ -169299,6 +169330,8 @@ Bright Memory:
       - os: windows
   gog:
     id: 1394309375
+  id:
+    lutris: bright-memory
   installDir:
     BrightMemory_EP1: {}
   steam:
@@ -169345,6 +169378,7 @@ Bright Memory:
     - 1779097696
     - 1873841175
     - 2096998203
+    lutris: bright-memory-infinite
     steamExtra:
     - 1409670
     - 1554690
@@ -218290,6 +218324,22 @@ Ciel Nosurge -Ushinawareta Hoshi e Sasagu Uta- DX:
     id: 1477480
 'Ciel Nosurge: Requiem for a Lost Star Deluxe':
   alias: 'Ciel Nosurge: Requiem for a Lost Star DX'
+Cinder City:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4651830.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4651830.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    lutris: cinder-city
+  steam:
+    id: 4651830
 Cinderella Escape 2 Revenge:
   alias: Cinderella Escape!! Revenge
 Cinderella Escape!:
@@ -617458,6 +617508,8 @@ Judas (2027):
       - save
       when:
       - store: steam
+  id:
+    lutris: judas--1
   steam:
     id: 388860
 Judas (upcoming):
@@ -854511,6 +854563,11 @@ Path of Exile 2:
   installDir:
     Path of Exile 2: {}
   launch:
+    <base>/PathOfExileClient.app:
+    - arguments: --steam
+      when:
+      - os: mac
+        store: steam
     <base>/PathOfExileSteam.exe:
     - arguments: --nopatch
       when:
@@ -906878,6 +906935,9 @@ Puppeteer:
       - save
       when:
       - store: steam
+  id:
+    steamExtra:
+    - 4276860
   steam:
     id: 3537960
 PuppetsVR:
@@ -1029549,8 +1029609,6 @@ Shutter:
   steam:
     id: 359560
 Shutter Story:
-  cloud:
-    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_3798860.bin:
       tags:
@@ -1029562,8 +1029620,12 @@ Shutter Story:
       - save
       when:
       - store: steam
+  gog:
+    id: 1732375232
   id:
     lutris: shutter-story
+    steamExtra:
+    - 4107750
   steam:
     id: 3798860
 Shuttle Siege:
@@ -1205479,6 +1205541,16 @@ The Legend of Excalipurr:
       - save
       when:
       - store: steam
+    <home>/AppData/Roaming/FALCOM/ED6:
+      tags:
+      - save
+      when:
+      - os: windows
+    <home>/AppData/Roaming/FALCOM/ED6/config.ini:
+      tags:
+      - config
+      when:
+      - os: windows
     <home>/Saved Games/FALCOM/ED6:
       tags:
       - save
@@ -1254010,6 +1254082,22 @@ Tiny Metal:
         store: steam
   steam:
     id: 1102100
+Tiny Misery:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4344270.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4344270.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    lutris: tiny-misery
+  steam:
+    id: 4344270
 Tiny Mortals VR:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1061460.bin:
@@ -1300170,6 +1300258,8 @@ Undefeated (2019):
       - store: steam
   id:
     lutris: undefeated-genesis
+    steamExtra:
+    - 4833720
   steam:
     id: 2088020
 Undefined:
@@ -1333537,6 +1333627,11 @@ WRC Generations:
       - save
       when:
       - store: steam
+    <winDocuments>/My Games/WRCG/SAVEDATA:
+      tags:
+      - save
+      when:
+      - os: windows
     <winDocuments>/My Games/WRCG/UserSettings.cfg:
       tags:
       - config
