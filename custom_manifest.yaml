@@ -221439,6 +221439,37 @@ City of God I - Prison Empire:
         store: steam
   steam:
     id: 466860
+City of Heroes:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_29500.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_29500.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/settings:
+      tags:
+      - config
+      when:
+      - os: windows
+  installDir:
+    City of Heroes: {}
+  launch:
+    <base>/City of Heroes.app:
+    - when:
+      - os: mac
+        store: steam
+    <base>/Installer/NCWLauncherSetup.exe:
+    - arguments: /InstallOrRun=CityOfHeroes
+      when:
+      - os: windows
+        store: steam
+  steam:
+    id: 29500
 'City of Jade: Imperial Frontier':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_862650.bin:
@@ -255849,6 +255880,7 @@ Creatures:
   id:
     gogExtra:
     - 1207658813
+    lutris: creatures
   installDir:
     Creatures The Albian Years: {}
   launch:
@@ -255880,6 +255912,7 @@ Creatures 2:
   id:
     gogExtra:
     - 1207658813
+    lutris: creatures-2
   installDir:
     Creatures The Albian Years: {}
   launch:
@@ -383064,6 +383097,7 @@ Empire Earth III:
   gog:
     id: 1207658859
   id:
+    lutris: empire-earth-iii
     steamExtra:
     - 63370
   installDir:
@@ -479528,6 +479562,12 @@ Gears of War 4:
       - save
       when:
       - os: windows
+    <winLocalAppData>/Microsoft.Pender/WarGame/Config:
+      tags:
+      - config
+      when:
+      - os: windows
+        store: microsoft
     <winLocalAppData>/Packages/Microsoft.Pender_8wekyb3d8bbwe/SystemAppData:
       tags:
       - config
@@ -480356,6 +480396,33 @@ GeminiArms:
         store: steam
   steam:
     id: 981450
+Geminism:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1467780.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1467780.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/CRAFTWORK/Geminism/Utage/SaveGeminismForeign:
+      tags:
+      - save
+      when:
+      - os: windows
+  installDir:
+    Geminism: {}
+  launch:
+    <base>/Geminism.exe:
+    - when:
+      - store: steam
+  steam:
+    id: 1467780
 Gems:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_732680.bin:
@@ -577261,7 +577328,7 @@ I Misteri di Maggia:
       - store: steam
     <winDocuments>/Savegames/I Misteri di Maggia:
       tags:
-      - config
+      - save
       when:
       - os: windows
   installDir:
@@ -577271,6 +577338,10 @@ I Misteri di Maggia:
     - when:
       - os: windows
         store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/VB and VBA Program Settings/Software/I Misteri di Maggia:
+      tags:
+      - config
   steam:
     id: 796400
 I Pay No Rent:
@@ -629316,6 +629387,23 @@ Keyboard Warrior:
         store: steam
   steam:
     id: 747120
+Keycap Keycap!:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5082580.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5082580.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    steamExtra:
+    - 5270560
+  steam:
+    id: 5082580
 Keyg:
   cloud:
     steam: true
@@ -944384,6 +944472,23 @@ Remnants of Naezith:
         store: steam
   steam:
     id: 590590
+Remnants of R'lyeh:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1794000.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1794000.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    steamExtra:
+    - 1794010
+  steam:
+    id: 1794000
 Remnants of The Arcane:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_498390.bin:
@@ -976941,6 +977046,60 @@ Rugby 20:
       workingDir: <base>/Exe
   steam:
     id: 846730
+Rugby 22:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1475850.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1475850.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/Data/Save:
+      when:
+      - store: steam
+  id:
+    lutris: rugby-22
+  installDir:
+    Rugby 22: {}
+  launch:
+    <base>/Exe/Rugby.exe:
+    - when:
+      - bit: 64
+        os: windows
+        store: steam
+      workingDir: <base>/Exe
+  steam:
+    id: 1475850
+Rugby 25:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2340870.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2340870.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/Saved Games/Rugby 25/**/*.sav:
+      when:
+      - os: windows
+        store: steam
+  installDir:
+    Rugby 25: {}
+  launch:
+    <base>/rugby24.exe:
+    - when:
+      - bit: 64
+        os: windows
+        store: steam
+  steam:
+    id: 2340870
 Rugby Challenge:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_20840.bin:
@@ -1029628,6 +1029787,20 @@ Shutter Story:
     - 4107750
   steam:
     id: 3798860
+'Shuttered: The Lost Tape':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3617710.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3617710.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 3617710
 Shuttle Siege:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_519020.bin:
@@ -1125366,6 +1125539,23 @@ Super Hockey Ball:
       - store: steam
   steam:
     id: 738950
+Super Hole:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4868890.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4868890.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    steamExtra:
+    - 4888610
+  steam:
+    id: 4868890
 Super Hop 'N' Bop ULTRA:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_514930.bin:
@@ -1330897,6 +1331087,8 @@ Volvox:
   steam:
     id: 392600
 "Volvy\u2019s Adventure: Reslimed":
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4523120.bin:
       tags:
@@ -1330908,9 +1331100,11 @@ Volvox:
       - save
       when:
       - store: steam
-    <winLocalAppData>/Volvys_Adventure_6/default/*.onion:
+    <winLocalAppData>/Volvys_Adventure_6/default:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
   installDir:
     "Volvy\u2019s Adventure": {}
   launch:
@@ -1353150,9 +1353344,11 @@ Wendy's Mart 3D:
       - save
       when:
       - store: steam
-    <base>/package.nw/save/*.rmmzsave:
+    <base>/package.nw/save:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
   installDir:
     Wendy Quest: {}
   launch:
@@ -1376695,6 +1376891,20 @@ Worms World Party Remastered:
       - config
   steam:
     id: 270910
+'Worms: Galactic Tactics':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3278930.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3278930.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 3278930
 Wormster Dash:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_818050.bin:
@@ -1378287,9 +1378497,8 @@ Wuthering Waves:
   installDir:
     Wuthering Waves: {}
   launch:
-    <base>/Wuthering Waves.exe:
-    - arguments: -krqlv=hd
-      when:
+    <base>/launcher.exe:
+    - when:
       - bit: 64
         os: windows
         store: steam
