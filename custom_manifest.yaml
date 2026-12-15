@@ -72220,6 +72220,13 @@ Apple Picker:
   id:
     steamExtra:
     - 4715760
+  installDir:
+    Apple Picker: {}
+  launch:
+    <base>/Apple Picker.exe:
+    - when:
+      - os: windows
+        store: steam
   steam:
     id: 4573410
 Apple Pop:
@@ -262812,6 +262819,23 @@ Crush Your Enemies:
       - save
       when:
       - os: windows
+  installDir:
+    Crush Zone Demolition Derby: {}
+  launch:
+    <base>/CZDD.app/Contents/MacOS/Crush Zone Demolition Derby:
+    - when:
+      - os: mac
+        store: steam
+    <base>/Crush Zone Demolition Derby.exe:
+    - when:
+      - bit: 64
+        os: windows
+        store: steam
+    <base>/Crush Zone Demolition Derby.x86_64:
+    - when:
+      - bit: 64
+        os: linux
+        store: steam
   registry:
     'HKEY_CURRENT_USER/Software/Desert Beagle/Crush Zone: Demolition Derby':
       tags:
@@ -373571,6 +373595,44 @@ Eden*:
         store: steam
   steam:
     id: 315810
+'Edenfall: Legacy of the First Wardens':
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2249060.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2249060.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winLocalAppData>/Edenfall/Saved/Config/Windows:
+      tags:
+      - config
+      when:
+      - os: windows
+    <winLocalAppData>/Edenfall/Saved/SaveGames:
+      tags:
+      - save
+      when:
+      - os: windows
+  id:
+    lutris: edenfall-legacy-of-the-first-wardens
+  installDir:
+    Edenfall: {}
+  launch:
+    <base>/Edenfall.exe:
+    - when:
+      - store: steam
+    - arguments: -dx11
+      when:
+      - os: linux
+        store: steam
+  steam:
+    id: 2249060
 'Edengate: The Edge of Life':
   cloud:
     steam: true
@@ -454510,6 +454572,41 @@ Fossilized Wonders:
       - store: steam
   steam:
     id: 3671710
+Fostering Apocalypse:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1667490.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1667490.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Incisor Studios/Fostering Apocalypse/Saves/**/*.json:
+      when:
+      - os: windows
+        store: steam
+    <home>/Library/Application Support/unity.IncisorStudios.FosteringApocalypse/*.json:
+      when:
+      - os: mac
+        store: steam
+  installDir:
+    Fostering Apocalypse: {}
+  launch:
+    <base>/Fostering Apocalypse.app/Contents/MacOS/Fostering Apocalypse:
+    - when:
+      - os: mac
+        store: steam
+    <base>/Fostering Apocalypse.exe:
+    - when:
+      - os: windows
+        store: steam
+  steam:
+    id: 1667490
 Foto Flash:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_778610.bin:
@@ -876329,6 +876426,8 @@ Planet Explorers:
       - config
       when:
       - os: linux
+  id:
+    lutris: planet-explorers
   installDir:
     Planet Explorers: {}
   launch:
