@@ -108797,13 +108797,16 @@ Ballionaire:
       - save
       when:
       - store: steam
-    <home>/.local/share/godot/app_userdata/Ballionaire/*.cloud.sav:
+    <winAppData>/Godot/app_userdata/ballionaire/*settings*.sav:
+      tags:
+      - config
       when:
-      - os: linux
-        store: steam
-    <winAppData>/Godot/app_userdata/ballionaire/*.cloud.sav:
+      - os: windows
+    <winAppData>/Godot/app_userdata/ballionaire/profile*.sav:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
   id:
     lutris: ballionaire
   installDir:
@@ -135032,6 +135035,8 @@ BioShock Infinite:
   steam:
     id: 8870
 BioShock Remastered:
+  alias: 'BioShock: Legacy Edition'
+'BioShock: Legacy Edition':
   cloud:
     gog: true
     steam: true
@@ -138713,6 +138718,7 @@ Black Future '88:
 'Black Geyser: Couriers of Darkness':
   cloud:
     gog: true
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1374930.bin:
       tags:
@@ -202381,12 +202387,12 @@ Caves of Qud:
       when:
       - os: windows
         store: steam
-    <home>/Library/Application Support/com.FreeholdGames.CavesOfQud/PlayerOptions.json:
+    <home>/Library/Application Support/com.FreeholdGames.CavesOfQud/Local/PlayerOptions.json:
       tags:
       - config
       when:
       - os: mac
-    <home>/Library/Application Support/com.FreeholdGames.CavesOfQud/Saves:
+    <home>/Library/Application Support/com.FreeholdGames.CavesOfQud/Synced/Saves:
       tags:
       - save
       when:
@@ -432557,6 +432563,8 @@ Final Fantasy VII:
       tags:
       - config
 Final Fantasy VII (2012):
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_39140.bin:
       tags:
@@ -683830,6 +683838,22 @@ Lost Borderline:
         store: steam
   steam:
     id: 837280
+Lost Boys of Mottistone:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4265090.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4265090.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4265090
 Lost Bros:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_434390.bin:
@@ -715522,12 +715546,17 @@ Marvel Rivals:
       - config
       when:
       - os: windows
-    <winLocalAppData>/Marvel/Saved/Saved/Config/MarvelUserSetting.ini:
+    <winLocalAppData>/Marvel/Saved/Saved/Config/MarvelUserSetting.json:
       tags:
       - config
       when:
       - os: windows
-    <winLocalAppData>/Marvel/Saved/Saved/Config/{id}/MarvelUserSetting.ini:
+    <winLocalAppData>/Marvel/Saved/Saved/Config/{id}/MarvelUserSetting.json:
+      tags:
+      - config
+      when:
+      - os: windows
+    <winLocalAppData>/Marvel/Saved/user_configs/{id}/navigation_red_dot:
       tags:
       - config
       when:
@@ -715564,7 +715593,7 @@ Marvel Snap:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/Second Dinner/SNAP:
+    <home>/AppData/LocalLow/Second Dinner/SNAP/Standalone:
       tags:
       - save
       when:
@@ -724032,6 +724061,12 @@ Medieval Dynasty:
       - save
       when:
       - os: windows
+    <winLocalAppData>/packages/ToplitzProductionsGmbH.MedievalDynasty_xk3erba5yp89y/SystemAppData/wgs:
+      tags:
+      - save
+      when:
+      - os: windows
+        store: microsoft
   gog:
     id: 1224667888
   id:
@@ -995808,6 +995843,9 @@ Sanitarium:
   steam:
     id: 284050
 Sanitarium Enhanced:
+  cloud:
+    gog: true
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4980620.bin:
       tags:
@@ -995822,8 +995860,9 @@ Sanitarium Enhanced:
     <home>/AppData/LocalLow/Ziggurat Interactive/Sanitarium/Steam/<storeUserId>:
       when:
       - store: steam
-  gog:
-    id: 1517593592
+  id:
+    gogExtra:
+    - 1904413710
   installDir:
     Sanitarium Enhanced: {}
   launch:
@@ -1086166,6 +1086205,8 @@ Squad Z:
   steam:
     id: 784030
 Squadron 42:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4045720.bin:
       tags:
@@ -1086177,6 +1086218,8 @@ Squadron 42:
       - save
       when:
       - store: steam
+  id:
+    lutris: squadron-42
   steam:
     id: 4045720
 Squadron 51:
@@ -1110666,6 +1110709,13 @@ Stratoscape:
         store: steam
   steam:
     id: 355490
+'Strawberry Shortcake: The Sweet Dreams Game':
+  files:
+    <base>/general.cfg:
+      tags:
+      - config
+      when:
+      - os: windows
 Strawberry Vinegar:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_407340.bin:
@@ -1149197,6 +1149247,8 @@ Tainted Grail:
       - save
       when:
       - store: steam
+  gog:
+    id: 1998038420
   steam:
     id: 5636180
 'Tainted Grail: Conquest':
@@ -1159117,6 +1159169,8 @@ Tekken 7:
       - save
       when:
       - os: windows
+  id:
+    lutris: tekken-7
   installDir:
     TEKKEN 7: {}
   launch:
@@ -1181369,6 +1181423,25 @@ The Dark Inside Me:
       - save
       when:
       - store: steam
+    <base>/config.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+    <winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 1/Savegames:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 1/config.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+  id:
+    lutris: the-dark-inside-me
+    steamExtra:
+    - 858230
   installDir:
     The Dark Inside Me: {}
   launch:
@@ -1181378,6 +1181451,37 @@ The Dark Inside Me:
         store: steam
   steam:
     id: 345230
+'The Dark Inside Me: Chapter II':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1263750.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1263750.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/config.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+    <winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 2/Savegames:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 2/config.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+  id:
+    lutris: the-dark-inside-me-chapter-ii
+  steam:
+    id: 1263750
 The Dark Legions:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_492530.bin:
@@ -1189577,12 +1189681,22 @@ The Finals:
       - save
       when:
       - store: steam
-    <winLocalAppData>/Discovery/Saved:
+    <winLocalAppData>/Discovery/Saved/Config/WindowsClient:
       tags:
       - config
       when:
       - os: windows
-    <winLocalAppData>/Discovery_Entrophy/Saved:
+    <winLocalAppData>/Discovery/Saved/SaveGames:
+      tags:
+      - config
+      when:
+      - os: windows
+    <winLocalAppData>/Discovery_Entrophy/Saved/Config/WindowsClient:
+      tags:
+      - config
+      when:
+      - os: windows
+    <winLocalAppData>/Discovery_Entrophy/Saved/SaveGames:
       tags:
       - config
       when:
@@ -1243721,7 +1243835,9 @@ Thief Simulator 2:
       when:
       - os: windows
   id:
+    lutris: thief-simulator-2
     steamExtra:
+    - 2272420
     - 3027860
   installDir:
     Thief Simulator 2: {}
@@ -1259132,6 +1259248,7 @@ Tom Clancy's Ghost Recon Breakpoint:
       when:
       - os: windows
   id:
+    lutris: ghost-recon-breakpoint
     steamExtra:
     - 2231410
   installDir:
@@ -1259171,6 +1259288,7 @@ Tom Clancy's Ghost Recon Phantoms:
       when:
       - os: windows
   id:
+    lutris: tom-clancys-ghost-recon-phantoms-eu
     steamExtra:
     - 272350
   steam:
@@ -1270328,6 +1270446,9 @@ Toxic Crusaders:
       - save
       when:
       - store: steam
+  id:
+    steamExtra:
+    - 4117350
   steam:
     id: 2303850
 Toxic Plumbing:
@@ -1316124,6 +1316245,7 @@ Vampire Survivors:
     - 3451100
     - 3929770
     - 4781330
+    - 5241360
   installDir:
     Vampire Survivors: {}
   launch:
