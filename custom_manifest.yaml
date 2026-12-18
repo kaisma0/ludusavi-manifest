@@ -25351,6 +25351,20 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! - A Reckless Disregard for Gravity:
       - store: steam
   steam:
     id: 15520
+AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1372460.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1372460.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 1372460
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! for the Awesome:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_15560.bin:
@@ -72206,6 +72220,8 @@ Apple Jack 1&2:
 Apple Knight:
   alias: Apple Slash
 Apple Picker:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4573410.bin:
       tags:
@@ -72217,6 +72233,12 @@ Apple Picker:
       - save
       when:
       - store: steam
+    <root>/userdata/<storeUserId>/4573410/remote/ApplePicker_SaveData.json:
+      tags:
+      - save
+      when:
+      - os: windows
+        store: steam
   id:
     steamExtra:
     - 4715760
@@ -217304,6 +217326,8 @@ Chronology:
   steam:
     id: 269330
 Chronomaster:
+  cloud:
+    gog: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1734350.bin:
       tags:
@@ -354651,6 +354675,8 @@ Drusilla Dreams:
       - save
       when:
       - os: windows
+  id:
+    lutris: druuna-morbus-gravis
 Dry Drowning:
   cloud:
     steam: true
@@ -486072,6 +486098,28 @@ Ghosts and Dragons:
     Ghosts and Dragons: {}
   steam:
     id: 460730
+'Ghosts of Bookland: A Book Adventure':
+  files:
+    <base>/Profiles:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/Save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/autoexec.cfg:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/display.cfg:
+      tags:
+      - config
+      when:
+      - os: windows
 Ghosts of Miami:
   cloud:
     steam: true
@@ -715546,17 +715594,12 @@ Marvel Rivals:
       - config
       when:
       - os: windows
-    <winLocalAppData>/Marvel/Saved/Saved/Config/MarvelUserSetting.json:
+    <winLocalAppData>/Marvel/Saved/Saved/Config:
       tags:
       - config
       when:
       - os: windows
-    <winLocalAppData>/Marvel/Saved/Saved/Config/{id}/MarvelUserSetting.json:
-      tags:
-      - config
-      when:
-      - os: windows
-    <winLocalAppData>/Marvel/Saved/user_configs/{id}/navigation_red_dot:
+    <winLocalAppData>/Marvel/Saved/user_configs/<storeUserId>/navigation_red_dot:
       tags:
       - config
       when:
@@ -764159,6 +764202,14 @@ Moysenland:
       - save
       when:
       - store: steam
+    <base>/EXTDataSave:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  id:
+    lutris: mozart-the-conspirators-of-prague
   installDir:
     Mozart Requiem: {}
   launch:
@@ -831065,7 +831116,12 @@ Opus Mortem:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/SIGONO/OPUS_ Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav:
+    <home>/AppData/LocalLow/SIGONO/OPUS_Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav:
+      tags:
+      - save
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/SIGONO_GOG/OPUS_Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav:
       tags:
       - save
       when:
@@ -831093,7 +831149,10 @@ Opus Mortem:
       - os: windows
         store: steam
   registry:
-    HKEY_CURRENT_USER/Software/SIGONO/OPUS_ Rocket of Whispers:
+    'HKEY_CURRENT_USER/Software/SIGONO/OPUS: Rocket of Whispers':
+      tags:
+      - config
+    'HKEY_CURRENT_USER/Software/SIGONO_GOG/OPUS: Rocket of Whispers':
       tags:
       - config
   steam:
@@ -891212,6 +891271,8 @@ Prehistoric Tales:
   steam:
     id: 466780
 Prehistorik:
+  cloud:
+    gog: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_745870.bin:
       tags:
@@ -891281,6 +891342,8 @@ Prehistorik (2014):
   steam:
     id: 331660
 Prehistorik 2:
+  cloud:
+    gog: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_749140.bin:
       tags:
@@ -1287689,6 +1287752,34 @@ Tug:
         store: steam
   steam:
     id: 277930
+Tugboat's Boneventure:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1959420.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1959420.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <root>/userdata/<storeUserId>/1959420/remote/options.txt:
+      tags:
+      - config
+      when:
+      - os: windows
+        store: steam
+    <root>/userdata/<storeUserId>/1959420/remote/save.txt:
+      tags:
+      - save
+      when:
+      - os: windows
+        store: steam
+  steam:
+    id: 1959420
 Tuition:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1054460.bin:
