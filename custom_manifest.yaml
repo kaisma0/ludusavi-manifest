@@ -51684,7 +51684,12 @@ Aliens versus Predator:
     id: 3730
 Aliens versus Predator 2:
   files:
-    <base>/Save/Player_0:
+    <base>/Profiles/*.txt:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/Save:
       tags:
       - save
       when:
@@ -78282,6 +78287,10 @@ Arkheron:
       - bit: 64
         os: windows
         store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Bonfire Studios/Torch:
+      tags:
+      - config
   steam:
     id: 3333850
 'Arknights: Endfield':
@@ -138774,6 +138783,8 @@ Black Future '88:
       - os: windows
   gog:
     id: 1342464301
+  id:
+    lutris: black-geyser-couriers-of-darkness
   installDir:
     Black Geyser Couriers of Darkness: {}
   launch:
@@ -272777,6 +272788,11 @@ Cyberpunk 2077:
       - save
       when:
       - store: steam
+    <base>/r6/config:
+      tags:
+      - config
+      when:
+      - os: windows
     <home>/Library/Application Support/CD Projekt Red/Cyberpunk 2077:
       tags:
       - config
@@ -342435,6 +342451,34 @@ Drag Star!:
         store: steam
   steam:
     id: 1016630
+Draggable:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5786220.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5786220.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/nomorevalid_cherrybyte/DRAGGABLE/Draggable:
+      tags:
+      - save
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/nomorevalid_cherrybyte/DRAGGABLE/Draggable/progress.json:
+      tags:
+      - config
+      when:
+      - os: windows
+  registry:
+    HKEY_CURRENT_USER/Software/nomorevalid_cherrybyte/DRAGGABLE:
+      tags:
+      - config
+  steam:
+    id: 5786220
 Draggo:
   files:
     <base>/Game.ini:
@@ -351791,6 +351835,28 @@ Drink Pro Tycoon:
         store: steam
   steam:
     id: 804430
+Drink the Ocean:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3498670.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3498670.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/saves/save.dat:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 3498670
 Drinks With Abbey:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1201870.bin:
@@ -385230,6 +385296,10 @@ Ender:
       - save
       when:
       - os: windows
+  id:
+    lutris: ender-lilies-quietus-of-the-knights
+    steamExtra:
+    - 1658570
   installDir:
     ENDER LILIES: {}
   launch:
@@ -385269,6 +385339,10 @@ Ender:
       - save
       when:
       - os: windows
+  id:
+    lutris: ender-magnolia-bloom-in-the-mist
+    steamExtra:
+    - 3424640
   installDir:
     ENDER MAGNOLIA: {}
   launch:
@@ -590210,6 +590284,28 @@ Incremental Epic Hero 2:
         store: steam
   steam:
     id: 1690710
+Incremental Factory:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2449430.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2449430.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winAppData>/incremental-factory:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 2449430
 'Incubation: Time Is Running Out':
   files:
     <base>/DATA:
@@ -779633,6 +779729,13 @@ NBA Hangtime:
 NBA Jam Extreme:
   id:
     lutris: nba-jam-extreme
+NBA Live 06:
+  files:
+    <winDocuments>/NBA LIVE 06:
+      tags:
+      - save
+      when:
+      - os: windows
 NBA Live 07:
   files:
     <winDocuments>/NBA LIVE 07:
@@ -812700,6 +812803,47 @@ Nuts:
         store: steam
   steam:
     id: 431680
+Nuvereth:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5829510.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5829510.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/nomorevalid/Nuvereth:
+      tags:
+      - save
+      when:
+      - os: windows
+    <home>/Library/Application Support/nomorevalid/Nuvereth:
+      tags:
+      - save
+      when:
+      - os: mac
+    <home>/Library/Preferences/unity.nomorevalid.Nuvereth.plist:
+      tags:
+      - config
+      when:
+      - os: mac
+    <xdgConfig>/unity3d/nomorevalid/Nuvereth:
+      tags:
+      - config
+      - save
+      when:
+      - os: linux
+  registry:
+    HKEY_CURRENT_USER/Software/nomorevalid/Nuvereth:
+      tags:
+      - config
+  steam:
+    id: 5829510
 Nux:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_307350.bin:
@@ -819389,6 +819533,28 @@ Office Run:
         store: steam
   steam:
     id: 626010
+Office chair curling:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4483800.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4483800.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winAppData>/OfficeChairCurling/datastore.json:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  id:
+    lutris: office-chair-curling
+  steam:
+    id: 4483800
 Office lovers:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_494450.bin:
@@ -1333344,6 +1333510,8 @@ WALL-E:
       - save
       when:
       - os: windows
+  id:
+    lutris: wall-e
   installDir:
     WALL E: {}
   launch:
