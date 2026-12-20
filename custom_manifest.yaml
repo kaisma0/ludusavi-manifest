@@ -32532,7 +32532,7 @@ Adastra:
       - os: mac
     <home>/Library/RenPy/Adastra-1513063297/persistent:
       tags:
-      - save
+      - config
       when:
       - os: mac
     <winAppData>/RenPy/Adastra-1513063297:
@@ -55840,6 +55840,20 @@ Alum:
         store: steam
   steam:
     id: 338420
+Alundra:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5678890.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5678890.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5678890
 Alvarok:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_729270.bin:
@@ -96578,6 +96592,22 @@ Avalon Legends Solitaire 3:
       - store: steam
   steam:
     id: 1224690
+'Avaria: Iron Rule':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4525800.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4525800.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  gog:
+    id: 1599488943
+  steam:
+    id: 4525800
 'Avaris 2: The Return of the Empress':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_421890.bin:
@@ -132748,12 +132778,12 @@ Big Helmet Heroes:
       - store: steam
     <root>/userdata/<storeUserId>/2397250/ac/WinAppDataLocal/BigHelmetHeroes:
       tags:
-      - config
+      - save
       when:
       - store: steam
     <winLocalAppData>/BigHelmetHeroes/Saved/Config:
       tags:
-      - save
+      - config
       when:
       - os: windows
     <winLocalAppData>/BigHelmetHeroes/Saved/SaveGames:
@@ -250141,7 +250171,7 @@ Country Girl Keiko:
       - os: windows
     <base>/System/Redneck.ini:
       tags:
-      - save
+      - config
       when:
       - os: windows
 Country Park:
@@ -274701,6 +274731,7 @@ DC Universe Online:
     HKEY_CURRENT_USER/Software/PHL Collective/DCJLCC:
       tags:
       - config
+      - save
   steam:
     id: 1944850
 DCL - The Game:
@@ -295401,7 +295432,7 @@ Deadhunt:
       - store: steam
     <base>/GtEngine.ini:
       tags:
-      - save
+      - config
       when:
       - os: windows
     <base>/Profiles:
@@ -297084,7 +297115,7 @@ Deadweight:
       - store: steam
     <winLocalAppData>/Oak/Saved/Config/Windows:
       tags:
-      - save
+      - config
       when:
       - os: windows
         store: steam
@@ -479726,7 +479757,7 @@ Gears of War 4:
       - store: steam
     <winLocalAppData>/Microsoft/Gears of War E-Day/Saves:
       tags:
-      - config
+      - save
       when:
       - os: windows
         store: steam
@@ -479744,7 +479775,7 @@ Gears of War 4:
         store: microsoft
     <winLocalAppData>/Packages/Microsoft.Fairlightbasegame_8wekyb3d8bbwe/SystemAppData/wgs:
       tags:
-      - config
+      - save
       when:
       - os: windows
         store: microsoft
@@ -479791,7 +479822,7 @@ Gears of War 4:
         store: microsoft
     <winLocalAppData>/Packages/Microsoft.Pender_8wekyb3d8bbwe/SystemAppData:
       tags:
-      - config
+      - save
       when:
       - os: windows
         store: microsoft
@@ -480715,7 +480746,7 @@ Gems Kingdom:
       - os: windows
     <home>/AppData/LocalLow/Graphium_Studio/Gems_Of_Destiny/SaveData/Settings.dat:
       tags:
-      - save
+      - config
       when:
       - os: windows
   installDir:
@@ -579229,7 +579260,7 @@ I-Fluid:
       - os: windows
     <base>/Res/driverEvas.dlu:
       tags:
-      - config
+      - save
       when:
       - os: windows
   installDir:
@@ -667647,7 +667678,7 @@ Level Devil:
       - store: steam
     <xdgData>/leveldevil:
       tags:
-      - config
+      - save
       when:
       - os: linux
   installDir:
@@ -670734,6 +670765,7 @@ Light Apprentice:
   registry:
     HKEY_CURRENT_USER/Software/Amazu Media/Light Apprentice:
       tags:
+      - config
       - save
   steam:
     id: 569570
@@ -685956,6 +685988,12 @@ Lost Railway:
       - save
       when:
       - store: steam
+    <winLocalAppData>/Bloom&Rage/Saved/Config/WinGDK:
+      tags:
+      - config
+      when:
+      - os: windows
+        store: microsoft
     <winLocalAppData>/Bloom&Rage/Saved/Config/Windows:
       tags:
       - config
@@ -686893,7 +686931,7 @@ Lost in Random:
       - store: steam
     <root>/userdata/<storeUserId>/2564520/remote/settingsSave:
       tags:
-      - save
+      - config
       when:
       - store: steam
   gog:
@@ -738763,7 +738801,7 @@ Mika and The Witch's Mountain:
       - os: windows
     <root>/userdata/<storeUserId>/1819460/ac/WinAppDataLocalLow/Chibig/Mika:
       tags:
-      - config
+      - save
       when:
       - store: steam
   id:
@@ -775810,7 +775848,7 @@ Mysterium:
   registry:
     HKEY_CURRENT_USER/Software/Big Fish Games/Games/Mystery Case Files - Ravenhearst:
       tags:
-      - config
+      - save
   steam:
     id: 50990
 'Mystery Case Files: Ravenhearst Unlocked':
@@ -779056,6 +779094,23 @@ NASCAR Racers:
 NASCAR Racing:
   id:
     lutris: nascar-racing
+NASCAR Racing 2002 Season:
+  files:
+    <base>/core.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/players/<storeUserId>:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/players/<storeUserId>/player.ini:
+      tags:
+      - config
+      when:
+      - os: windows
 NASCAR Racing 2003 Season:
   files:
     <base>/core.ini:
@@ -802657,7 +802712,7 @@ Ninja Gaiden 4:
         store: gog
     <home>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/GOGUser_<storeUserId>/systems.bin:
       tags:
-      - save
+      - config
       when:
       - os: windows
         store: gog
@@ -802674,7 +802729,7 @@ Ninja Gaiden 4:
         store: steam
     <home>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/SteamUser_<storeUserId>/systems.bin:
       tags:
-      - save
+      - config
       when:
       - os: windows
         store: steam
@@ -827891,6 +827946,29 @@ Onigiri:
         store: steam
   steam:
     id: 290470
+Onigotchi:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4184190.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4184190.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winLocalAppData>/Onigotchi/save.ini:
+      tags:
+      - save
+      when:
+      - os: windows
+  gog:
+    id: 1143940010
+  steam:
+    id: 4184190
 Onii-Chan:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_807920.bin:
@@ -882726,7 +882804,7 @@ Pokris:
       - os: windows
     <base>/R8AE01/nand/title/00010000/52384145/data/GD0:
       tags:
-      - save
+      - config
       when:
       - os: windows
     <base>/settings.ini:
@@ -977094,6 +977172,35 @@ Rubik's Cube VR:
       - store: steam
   steam:
     id: 948940
+Rubinite:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1845250.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1845250.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Cup Dog Games/Rubinite/Release:
+      tags:
+      - save
+      when:
+      - os: windows
+    <home>/Library/Application Support/Cup Dog Games/Rubinite/Release:
+      tags:
+      - save
+      when:
+      - os: mac
+  id:
+    steamExtra:
+    - 4854050
+  steam:
+    id: 1845250
 'Ruby & Majesty: Treasure Team':
   cloud:
     steam: true
@@ -1030551,7 +1030658,7 @@ SiN Reloaded:
       - store: steam
     <home>/Saved Games/Nightdive Studios/SiN Reloaded:
       tags:
-      - save
+      - config
       when:
       - os: windows
     <home>/Saved Games/Nightdive Studios/SiN Reloaded/base/save/*.pak.zst:
@@ -1043824,7 +1043931,7 @@ Slackers Carts of Glory:
       - store: steam
     <winLocalAppData>/CartOfGlory/Saved/Config/WindowsNoEditor/GameUserSettings.ini:
       tags:
-      - save
+      - config
       when:
       - os: windows
     <winLocalAppData>/CartOfGlory/Saved/SaveGames/MySlot.sav:
@@ -1076313,6 +1076420,8 @@ Sparkour:
   steam:
     id: 2449800
 'Sparky Rush: Purrils in Pawsville!':
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_3592020.bin:
       tags:
@@ -1121261,6 +1121370,7 @@ Sunfluffs:
     <winAppData>/Sunfluffs:
       tags:
       - config
+      - save
       when:
       - os: windows
   id:
@@ -1157653,6 +1157763,22 @@ Team A.R.G. Anthology:
         store: steam
   steam:
     id: 893490
+Team Buddies:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3521810.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3521810.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 3521810
 Team Fortress:
   id:
     lutris: team-fortress
@@ -1219885,6 +1220011,7 @@ The Powder Toy:
     <base>/userdata:
       tags:
       - config
+      - save
       when:
       - os: windows
       - os: linux
@@ -1315994,7 +1316121,7 @@ Valor Mortis:
       - os: windows
     <winLocalAppData>/ValorMortisMSG/Saved/Config/Windows:
       tags:
-      - save
+      - config
       when:
       - os: windows
         store: microsoft
@@ -1320893,7 +1321020,7 @@ Venture Seas:
       - os: windows
     <winDocuments>/KoeiTecmo/Venus Vacation PRISM - DEAD OR ALIVE Xtreme -/Savedata/<storeUserId>:
       tags:
-      - config
+      - save
       when:
       - os: windows
   installDir:
@@ -1341748,7 +1341875,7 @@ Warhalla:
       - os: windows
     <winDocuments>/Black Lab Games/Warhammer 40,000 Battlesector/Saves:
       tags:
-      - config
+      - save
       when:
       - os: windows
   gog:
@@ -1395843,7 +1395970,7 @@ Zero Wing:
         store: steam
     <home>/Saved Games/Zero Wing/<storeUserId>/settings.cfg:
       tags:
-      - save
+      - config
       when:
       - os: windows
         store: steam
