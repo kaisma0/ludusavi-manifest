@@ -17068,11 +17068,8 @@ A Normal Lost Phone:
       - config
   steam:
     id: 523210
-? A Normal Quiz Game where you try to solve questions but the questions have tricks
-  and gimmicks and if you get them wrong you have to beat a wacky punishment but they
-  are kinda fun so you lowkey wanna do them even if it means getting the question
-  wrong.
-: cloud:
+A Normal Quiz Game:
+  cloud:
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_5109940.bin:
@@ -17087,6 +17084,11 @@ A Normal Lost Phone:
       - store: steam
   steam:
     id: 5109940
+? A Normal Quiz Game where you try to solve questions but the questions have tricks
+  and gimmicks and if you get them wrong you have to beat a wacky punishment but they
+  are kinda fun so you lowkey wanna do them even if it means getting the question
+  wrong.
+: alias: A Normal Quiz Game
 "A Nova Calif\xF3rnia":
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_699510.bin:
@@ -100283,6 +100285,8 @@ Aztez:
   steam:
     id: 244750
 Aztlan Uncovered:
+  alias: 'Aztlan Uncovered: Prologue'
+'Aztlan Uncovered: Prologue':
   cloud:
     steam: true
   files:
@@ -100296,11 +100300,18 @@ Aztlan Uncovered:
       - save
       when:
       - store: steam
-    <winLocalAppData>/AztlanUncovered/Saved/SaveGames:
+    <winLocalAppData>/AztlanUncovered/Saved/SaveGames/saveGame.sav:
       tags:
       - save
       when:
       - os: windows
+    <winLocalAppData>/AztlanUncovered/Saved/SaveGames/settings.sav:
+      tags:
+      - config
+      when:
+      - os: windows
+  id:
+    lutris: aztlan-uncovered
   installDir:
     Aztlan Uncovered: {}
   launch:
@@ -124072,6 +124083,30 @@ BeatShips:
       - store: steam
   steam:
     id: 1019400
+Beatblock:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3045200.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3045200.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winAppData>/beatblock:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  id:
+    lutris: beatblock
+  steam:
+    id: 3045200
 'Beatbuddy: On Tour':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_412970.bin:
@@ -151161,6 +151196,25 @@ Bloodville:
         store: steam
   steam:
     id: 3802770
+Bloodwash:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1598160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1598160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Black Eyed Priest Games and Henry Hoare/Bloodwash:
+      tags:
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 1598160
 'Bloodwings: Pumpkinhead''s Revenge':
   files:
     <base>/*.PHS:
@@ -218211,6 +218265,22 @@ Chuzzle:
         store: steam
   steam:
     id: 3310
+Chuzzle 2:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4157840.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4157840.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4157840
 Cibele:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_408120.bin:
@@ -372563,6 +372633,7 @@ Echoes of Mystralia:
     id: 2776940
 Echoes of the End:
   cloud:
+    gog: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2821610.bin:
@@ -428028,6 +428099,19 @@ Femida:
         store: steam
   steam:
     id: 1167640
+Femidko Puzzle:
+  files:
+    <xdgConfig>/unity3d/Femidko's Studio/Femidko Puzzle:
+      tags:
+      - config
+      - save
+      when:
+      - os: linux
+  registry:
+    HKEY_CURRENT_USER/Software/Femidko's Studio/Femidko Puzzle:
+      tags:
+      - config
+      - save
 'Feminazi: 3000':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_705070.bin:
@@ -623322,6 +623406,22 @@ KONOSUBA - God's Blessing on this Wonderful World! Love For These Clothes Of Des
       - config
   steam:
     id: 2349140
+KOTAMON:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4294490.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4294490.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4294490
 KRUM - Edge of Darkness:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_420210.bin:
@@ -722528,6 +722628,8 @@ Meccha Chameleon:
       - config
       when:
       - os: windows
+  id:
+    lutris: meccha-chameleon--1
   installDir:
     MECCHA CHAMELEON: {}
   launch:
@@ -798895,6 +798997,25 @@ Night & Day:
         store: steam
   steam:
     id: 1097340
+Night At the Gates of Hell:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2026870.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2026870.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Black Eyed Priest Games/Night at the Gates of Hell/*.sav:
+      tags:
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 2026870
 Night Blights:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_446910.bin:
@@ -868059,6 +868180,8 @@ Pill After Pill:
       - save
       when:
       - store: steam
+  id:
+    lutris: pill-after-pill
   steam:
     id: 4062420
 Pill Cosbi:
@@ -954204,6 +954327,25 @@ Rewind:
         store: steam
   steam:
     id: 438260
+Rewind Or Die:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2329130.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2329130.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    HKEY_CURRENT_USER/SOFTWARE/Comp-3 Interactive/Rewind or Die:
+      tags:
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 2329130
 Rewrite:
   alias: Rewrite+
 Rewrite+:
@@ -1050687,6 +1050829,22 @@ Smoke Town:
       - store: steam
   steam:
     id: 4624100
+Smoke a Billion Cigarettes:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5839530.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5839530.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5839530
 Smoke and Sacrifice:
   cloud:
     steam: true
@@ -1208168,6 +1208326,7 @@ The Liar Princess and the Blind Prince:
     id: 3901910
 The Life and Suffering of Prince Jerian:
   cloud:
+    gog: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2936290.bin:
@@ -1208194,7 +1208353,14 @@ The Life and Suffering of Prince Jerian:
       when:
       - os: mac
         store: steam
+  gog:
+    id: 1194008123
   id:
+    gogExtra:
+    - 1290498090
+    - 1311063219
+    - 1432406750
+    - 2026920740
     lutris: the-life-and-suffering-of-prince-jerian
     steamExtra:
     - 3131940
@@ -1316546,6 +1316712,22 @@ Vampire Hunters:
     Vampire_Martina-Bloody_Day_228: {}
   steam:
     id: 1060360
+Vampire Party:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5711280.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5711280.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5711280
 'Vampire Slave 1: A Yaoi Visual Novel':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1658830.bin:
