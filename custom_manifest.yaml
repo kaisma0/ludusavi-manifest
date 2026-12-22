@@ -25365,6 +25365,11 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
       - save
       when:
       - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Dejobaan Games/Aaaaa!:
+      tags:
+      - config
+      - save
   steam:
     id: 1372460
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! for the Awesome:
@@ -33924,6 +33929,8 @@ Adventure Slime:
   steam:
     id: 1146500
 'Adventure Time: Explore the Dungeon Because I Don''t Know!':
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_243560.bin:
       tags:
@@ -33935,6 +33942,12 @@ Adventure Slime:
       - save
       when:
       - store: steam
+    <root>/userdata/<storeUserId>/243560/remote:
+      tags:
+      - save
+      when:
+      - os: windows
+        store: steam
     <winAppData>/Wayforward Technologies/AdventureTime:
       tags:
       - config
@@ -61549,6 +61562,11 @@ Ancient Abyss:
       - save
       when:
       - store: steam
+    C:/Users/<storeUserId>/AppData/Roaming/com.c5games.AncientAliens/Local Store/userData.txt:
+      tags:
+      - save
+      when:
+      - os: windows
   installDir:
     Ancient Aliens: {}
   launch:
@@ -209754,6 +209772,8 @@ Chessmaster Challenge:
       - save
       when:
       - os: windows
+  id:
+    lutris: chessmaster-grandmaster-edition
   installDir:
     Chessmaster Grandmaster Edition: {}
   launch:
@@ -272923,14 +272943,22 @@ Cyberpunk 2077:
         store: microsoft
   id:
     gogExtra:
+    - 1210145208
     - 1256837418
     - 1274966284
     - 1373464609
     - 1423049311
+    - 1445725644
+    - 1459079811
     - 1475517224
     - 1486144755
     - 1548764757
     - 1597316373
+    - 1767557854
+    - 1919287399
+    - 2011617304
+    - 2039408981
+    - 2116847748
     lutris: cyberpunk-2077
     steamExtra:
     - 1495710
@@ -306085,6 +306113,20 @@ Deficis:
         store: steam
   steam:
     id: 377220
+Defilade:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5246700.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5246700.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5246700
 Definitely Sneaky but Not Sneaky:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_954010.bin:
@@ -341851,6 +341893,7 @@ Draconic Route:
   id:
     gogExtra:
     - 1207659250
+    lutris: dracula-4-shadow-of-the-dragon
   installDir:
     Dracula 5 The Blood Legacy: {}
   launch:
@@ -341891,6 +341934,7 @@ Draconic Route:
   id:
     gogExtra:
     - 1207659250
+    lutris: dracula-5-the-blood-legacy
   installDir:
     Dracula 5 The Blood Legacy: {}
   launch:
@@ -350744,6 +350788,12 @@ Dressmaker:
   cloud:
     steam: true
   files:
+    /AppData/LocalLow/Cozy Lives/Dressmaker:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
     <base>/../../../appcache/stats/UserGameStatsSchema_4019220.bin:
       tags:
       - save
@@ -350754,14 +350804,6 @@ Dressmaker:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/Cozy Lives/Dressmaker:
-      when:
-      - os: windows
-        store: steam
-    <home>/Documents/Cozy Lives/Dressmaker:
-      when:
-      - os: mac
-        store: steam
   id:
     lutris: dressmaker--1
   installDir:
@@ -456064,8 +456106,14 @@ Foxy Dumplings:
       - save
       when:
       - store: steam
+  gog:
+    id: 1832049867
   id:
+    gogExtra:
+    - 2095469364
+    lutris: foxy-dumplings
     steamExtra:
+    - 4454370
     - 4731190
   steam:
     id: 4184130
@@ -562292,6 +562340,18 @@ Hoops VR:
     Hoops VR: {}
   steam:
     id: 487770
+'Hooters: Road Trip':
+  files:
+    <base>/SAVE/<storeUserId>/<storeUserId>.PLR:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/VIDEO.CFG:
+      tags:
+      - config
+      when:
+      - os: windows
 Hop Step Sing! Astral Piece:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1204930.bin:
@@ -567656,6 +567716,10 @@ House of Velez Part 1:
       - save
       when:
       - os: windows
+  id:
+    lutris: house-of-velez-part-1
+    steamExtra:
+    - 1061740
   installDir:
     House of Velez part 1: {}
   launch:
@@ -910984,6 +911048,8 @@ Puzzle Pirates:
       - save
       when:
       - store: steam
+  id:
+    lutris: puzzle-pirates
   installDir:
     Puzzle Pirates: {}
   launch:
@@ -1005686,6 +1005752,25 @@ Seals of the Bygone:
       - os: windows
   id:
     lutris: search-and-rescue-vietnam-med-evac
+Search Party:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1418540.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1418540.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/games by lum/SEARCH PARTY DIRECTORS CUT/saveData:
+      tags:
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 1418540
 Search and Rescue 2:
   files:
     <base>/dat:
@@ -1035112,6 +1035197,13 @@ Silver Knight:
         store: steam
   steam:
     id: 432170
+Silver Palace:
+  files:
+    <winLocalAppData>/SilverPalace/Saved/Config/Windows/Engine.ini:
+      tags:
+      - config
+      when:
+      - os: windows
 Silver Pines:
   cloud:
     steam: true
@@ -1053206,6 +1053298,27 @@ Sniper Hunter Adventure 3D:
         store: steam
   steam:
     id: 723190
+Sniper Killer:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2389570.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2389570.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Black Eyed Priest Games/Sniper Killer:
+      tags:
+      - save
+      when:
+      - os: windows
+  id:
+    lutris: sniper-killer
+  steam:
+    id: 2389570
 Sniper Rust VR:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_710740.bin:
@@ -1254722,6 +1254835,8 @@ Tiny Force Deluxe:
   steam:
     id: 688620
 Tiny Fortress:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4352900.bin:
       tags:
@@ -1254733,7 +1254848,20 @@ Tiny Fortress:
       - save
       when:
       - store: steam
+    <root>/userdata/<storeUserId>/4352900/remote/tiny_fortress_v1_0_save.dat:
+      tags:
+      - config
+      - save
+      when:
+      - store: steam
+    <winAppData>/Godot/app_userdata/Tiny Fortress/Tiny Fortress v1.0.save:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
   id:
+    lutris: tiny-fortress
     steamExtra:
     - 4613880
   installDir:
@@ -1328495,6 +1328623,12 @@ Visions of Mana:
       - save
       when:
       - os: windows
+    <winLocalAppData>/Packages/39EA002F.VSIONSofMANA_n746a19ndrrjg/SystemAppData/wgs:
+      tags:
+      - save
+      when:
+      - os: windows
+        store: microsoft
     <winLocalAppData>/VisionsofMana/Saved/Config/WindowsNoEditor:
       tags:
       - config
