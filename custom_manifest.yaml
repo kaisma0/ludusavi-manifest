@@ -784,14 +784,17 @@ $1 Ride:
     - 3954230
     - 3954250
     - 3954260
+    - 3986520
     - 4521800
     - 4521810
     - 4521820
     - 4521830
     - 4521840
     - 4601250
+    - 4626160
     - 4707780
     - 5283790
+    - 5796940
   installDir:
     007 First Light: {}
   launch:
@@ -11842,7 +11845,7 @@ $1 Ride:
       when:
       - os: windows
         store: microsoft
-    <winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs/<storeUserId>:
+    <winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs:
       tags:
       - save
       when:
@@ -17308,6 +17311,8 @@ A Place Out Here:
   steam:
     id: 3149450
 A Place for Every Potion:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_5189500.bin:
       tags:
@@ -17319,34 +17324,11 @@ A Place for Every Potion:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/GlobalProgress:
+    <home>/AppData/LocalLow/CubeQuad/A Place for Every Potion:
+      tags:
+      - save
       when:
-      - store: steam
-    <home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PlayerProgress:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PlayerSettings:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PotionsPersistentData_*:
-      when:
-      - store: steam
-    <home>/Library/Application Support/CubeQuad/A Place for Every Potion/GlobalProgress:
-      when:
-      - os: mac
-        store: steam
-    <home>/Library/Application Support/CubeQuad/A Place for Every Potion/PlayerProgress:
-      when:
-      - os: mac
-        store: steam
-    <home>/Library/Application Support/CubeQuad/A Place for Every Potion/PlayerSettings:
-      when:
-      - os: mac
-        store: steam
-    <home>/Library/Application Support/CubeQuad/A Place for Every Potion/PotionsPersistentData_*:
-      when:
-      - os: mac
-        store: steam
+      - os: windows
   installDir:
     A Place for Every Potion: {}
   launch:
@@ -20739,19 +20721,7 @@ A.I.M. Racing:
   steam:
     id: 46200
 'A.I.M.3: War Protocol':
-  files:
-    <base>/../../../appcache/stats/UserGameStatsSchema_1171340.bin:
-      tags:
-      - save
-      when:
-      - store: steam
-    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1171340.bin:
-      tags:
-      - save
-      when:
-      - store: steam
-  steam:
-    id: 1171340
+  alias: 'A.I.M.: War Protocol'
 'A.I.M.: Artificial Intelligence Machine':
   files:
     <base>/SAVES:
@@ -20768,6 +20738,20 @@ A.I.M. Racing:
     id: 1771535160
 'A.I.M.: Artificial Intelligence Machines':
   alias: 'A.I.M.: Artificial Intelligence Machine'
+'A.I.M.: War Protocol':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1171340.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1171340.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 1171340
 A.L.A.N.:
   cloud:
     steam: true
@@ -100031,6 +100015,22 @@ Azai - TD:
     - 3769110
   steam:
     id: 2994220
+'Azaran: The Demon Bottle':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3895180.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3895180.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    lutris: azaran-the-demon-bottle--1
+  steam:
+    id: 3895180
 'Azkend 2: The World Beneath':
   cloud:
     steam: true
@@ -151106,6 +151106,8 @@ Bloodsports.TV:
       - save
       when:
       - store: steam
+  id:
+    lutris: bloodstained-the-scarlet-engagement
   steam:
     id: 1883810
 'Bloodstone: An Epic Dwarven Tale':
@@ -158992,6 +158994,10 @@ Boomeroad:
     <base>/BOOMEROAD.exe:
     - when:
       - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Bandai Namco Studios Inc_/BOOMEROAD:
+      tags:
+      - config
   steam:
     id: 2512820
 Boon Boon:
@@ -170754,6 +170760,11 @@ Broken Arrow:
       - os: windows
   gog:
     id: 1963042399
+  id:
+    steamExtra:
+    - 4151720
+    - 4232510
+    - 5511350
   installDir:
     broken_arrow: {}
   steam:
@@ -194787,6 +194798,8 @@ Cars 2:
       - save
       when:
       - os: windows
+  id:
+    lutris: cars-2
   installDir:
     Cars 2: {}
   launch:
@@ -272491,6 +272504,20 @@ CyberRunner:
     CyberRunner: {}
   steam:
     id: 1117000
+'CyberSprawl: Survivors':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_5197750.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_5197750.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 5197750
 CyberTaxi:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1420850.bin:
@@ -281193,6 +281220,20 @@ Dark Deity 2:
         store: steam
   steam:
     id: 2446600
+Dark Deity 3:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4576910.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4576910.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4576910
 'Dark Descent: The Blue Rose':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_676800.bin:
@@ -327538,6 +327579,13 @@ Disney Universe:
         store: steam
   steam:
     id: 2439220
+'Disney''s Active Play: The Lion King II - Simba''s Pride':
+  files:
+    <base>/HiScores.sav:
+      tags:
+      - save
+      when:
+      - os: windows
 Disney's Aladdin:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_561100.bin:
@@ -344397,6 +344445,12 @@ Dragon Quest VII Reimagined:
       - save
       when:
       - store: steam
+    <winDocuments>/My Games/DRAGON QUEST VII/Steam/<storeUserId>/release/Saved/SaveGames/Book/GameSaveData*.sav:
+      tags:
+      - save
+      when:
+      - os: windows
+        store: steam
     <winDocuments>/My Games/DRAGON QUEST VII/Steam/<storeUserId>/release/Saved/SaveGames/GameSaveData*.sav:
       tags:
       - save
@@ -530511,6 +530565,32 @@ Hat Trick Header:
     Hat Trick Header: {}
   steam:
     id: 487730
+'Hatarake!: Working Hard! Even though I getting isekai''d!':
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4484350.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4484350.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/www/save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/www/save/config.rgpsave:
+      tags:
+      - config
+      when:
+      - os: windows
+  steam:
+    id: 4484350
 Hatch:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_871190.bin:
@@ -586663,6 +586743,20 @@ Imperium Romanum:
     id: 23400
 Imperium Romanum (2008):
   alias: Imperium Romanum
+Imperium Romanum II:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1387490.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1387490.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 1387490
 'Imperiums: Greek Wars':
   cloud:
     steam: true
@@ -601345,6 +601439,7 @@ Intrusion 2:
       when:
       - store: steam
   id:
+    lutris: intrusion-2
     steamExtra:
     - 217470
   installDir:
@@ -623776,6 +623871,22 @@ Kaboom Monsters:
         store: steam
   steam:
     id: 461490
+Kaboomania:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4355080.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4355080.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4355080
 Kabounce:
   cloud:
     steam: true
@@ -798753,9 +798864,16 @@ Nicktoons & The Dice of Destiny:
       - save
       when:
       - store: steam
-    <winLocalAppData>/Dice/Saved/SaveGames/**/*.sav:
+    <winLocalAppData>/Dice/Saved/Config/Windows/GameUserSettings.ini:
+      tags:
+      - config
       when:
-      - store: steam
+      - os: windows
+    <winLocalAppData>/Dice/Saved/SaveGames/*.sav:
+      tags:
+      - save
+      when:
+      - os: windows
   installDir:
     Nicktoons and The Dice of Destiny: {}
   launch:
@@ -925225,8 +925343,6 @@ Ragdoll Runners:
   steam:
     id: 404820
 Rage:
-  cloud:
-    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_9200.bin:
       tags:
@@ -1135654,6 +1135770,12 @@ Survival Ball:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/Rockbyte/Survival Ball:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
   installDir:
     SurvivalBall: {}
   launch:
@@ -1191713,6 +1191835,22 @@ The Forest Quartet:
       - save
   steam:
     id: 1620720
+The Forest Watches:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4180230.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4180230.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    lutris: the-forest-watches
+  steam:
+    id: 4180230
 The Forest of Doom:
   cloud:
     steam: true
@@ -1209130,12 +1209268,7 @@ The Lion King:
       tags:
       - config
 'The Lion King II: Simba''s Pride - Active Play':
-  files:
-    <base>/HiScores.sav:
-      tags:
-      - save
-      when:
-      - os: windows
+  alias: 'Disney''s Active Play: The Lion King II - Simba''s Pride'
 'The Lion King II: Simba''s Pride GameBreak!':
   files:
     <base>/HiScores.sav:
@@ -1242623,6 +1242756,7 @@ Theatre of War (2006):
     id: 63960
 'Theatre of War: Rearmed':
   cloud:
+    gog: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2097940.bin:
@@ -1242635,9 +1242769,13 @@ Theatre of War (2006):
       - save
       when:
       - store: steam
-    <base>/Users/**/*.*:
+    <base>/Users:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
+  gog:
+    id: 1526275635
   installDir:
     Theatre of War Rearmed: {}
   launch:
@@ -1243184,6 +1243322,30 @@ Theory of Fear:
         store: steam
   steam:
     id: 605180
+'Theos: Cities of Myth':
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3002130.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3002130.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Triskell Interactive/Theos/Saves:
+      tags:
+      - save
+      when:
+      - os: windows
+  id:
+    steamExtra:
+    - 4664450
+  steam:
+    id: 3002130
 There Are No Orcs:
   cloud:
     steam: true
@@ -1271777,6 +1271939,8 @@ Toy Story Mania!:
       - save
       when:
       - os: windows
+  id:
+    lutris: toy-story-mania
   installDir:
     Toy Story Mania: {}
   launch:
@@ -1359054,6 +1359218,7 @@ Whiskered Away:
 Whiskerwood:
   cloud:
     epic: true
+    gog: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2489330.bin:
@@ -1359066,20 +1359231,18 @@ Whiskerwood:
       - save
       when:
       - store: steam
-    <home>/Library/Application Support/Epic/Whiskerwood/Saved/SaveGames/_meta.sav:
-      when:
-      - os: mac
-        store: steam
-    <home>/Library/Application Support/Epic/Whiskerwood/Saved/saves_player/*.whisker:
-      when:
-      - os: mac
-        store: steam
     <winLocalAppData>/Whiskerwood/Saved/SaveGames/_meta.sav:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
     <winLocalAppData>/Whiskerwood/Saved/saves_player/*.whisker:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
+  gog:
+    id: 1924240273
   installDir:
     Whiskerwood: {}
   launch:
