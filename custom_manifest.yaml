@@ -64351,6 +64351,8 @@ Angry Video Game Nerd Adventures:
       - os: windows
   id:
     lutris: angry-video-game-nerd-adventures
+    steamExtra:
+    - 409750
   installDir:
     Angry Video Game Nerd Adventures: {}
   launch:
@@ -105731,6 +105733,8 @@ Bad Day L.A.:
       - save
       when:
       - os: windows
+  id:
+    lutris: american-mcgee-presents-bad-day-la
 'Bad Dream: Afterlife':
   cloud:
     steam: true
@@ -139318,6 +139322,8 @@ Black Mirror:
     gogExtra:
     - 2059261950
     lutris: black-mirror-2017
+    steamExtra:
+    - 755700
   installDir:
     Black Mirror IV: {}
   launch:
@@ -197159,6 +197165,20 @@ Castle Woodwarf 2:
         store: steam
   steam:
     id: 1065580
+Castle in The Clouds:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1281160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1281160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 1281160
 Castle in the Darkness:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_262960.bin:
@@ -296538,6 +296558,25 @@ Deadly Metal:
       - store: steam
   steam:
     id: 513540
+Deadly Night:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2026880.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2026880.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Cubyte Games/Deadly Night:
+      tags:
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 2026880
 Deadly Path:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1064480.bin:
@@ -352101,6 +352140,9 @@ Drink the Ocean:
       - save
       when:
       - os: windows
+  id:
+    steamExtra:
+    - 5870080
   steam:
     id: 3498670
 Drinks With Abbey:
@@ -493215,6 +493257,7 @@ Go Kart Survival:
     id: 713570
 Go Mecha Ball:
   cloud:
+    epic: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2008510.bin:
@@ -493227,17 +493270,16 @@ Go Mecha Ball:
       - save
       when:
       - store: steam
-    <home>/.config/unity3d/GMBSaveData/<storeUserId>/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin:
+    <home>/AppData/LocalLow/WhalePeakGames/GoMechaBall/GMBSaveData:
+      tags:
+      - config
+      - save
       when:
-      - os: linux
-        store: steam
-    <home>/AppData/LocalLow/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin:
-      when:
-      - store: steam
-    <xdgData>/unity3d/GMBSaveData/<storeUserId>/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin:
-      when:
-      - os: linux
-        store: steam
+      - os: windows
+  id:
+    lutris: go-mecha-ball
+    steamExtra:
+    - 2717500
   installDir:
     Go Mecha Ball: {}
   launch:
@@ -701474,6 +701516,8 @@ Mad Riders:
       - os: windows
   id:
     lutris: mad-riders
+    steamExtra:
+    - 208881
   installDir:
     Mad Riders: {}
   launch:
@@ -738375,30 +738419,7 @@ Might & Magic X - Legacy:
   steam:
     id: 256410
 'Might & Magic: Fates TCG':
-  files:
-    <base>/../../../appcache/stats/UserGameStatsSchema_3918850.bin:
-      tags:
-      - save
-      when:
-      - store: steam
-    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3918850.bin:
-      tags:
-      - save
-      when:
-      - store: steam
-  id:
-    lutris: might-and-magic-fates-the-trading-card-game
-  installDir:
-    FATES: {}
-  launch:
-    <base>/fates.exe:
-    - arguments: --steam
-      when:
-      - bit: 64
-        os: windows
-        store: steam
-  steam:
-    id: 3918850
+  alias: 'Might and Magic: The Card Game'
 Might & Mayhem:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_646820.bin:
@@ -738590,6 +738611,31 @@ Might and Magic IX:
   id:
     gogExtra:
     - 1207658788
+'Might and Magic: The Card Game':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3918850.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3918850.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    lutris: might-and-magic-fates-the-trading-card-game
+  installDir:
+    FATES: {}
+  launch:
+    <base>/fates.exe:
+    - arguments: --steam
+      when:
+      - bit: 64
+        os: windows
+        store: steam
+  steam:
+    id: 3918850
 'Might and Magic: World of Xeen':
   cloud:
     gog: true
@@ -751787,6 +751833,68 @@ Money Master:
       - store: steam
   steam:
     id: 929460
+'Money for Girls: Amortized':
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4833450.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4833450.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/game/saves/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+      - os: mac
+      - os: linux
+    <base>/game/saves/persistent:
+      tags:
+      - config
+      when:
+      - os: windows
+      - os: mac
+      - os: linux
+    <home>/.renpy/MoneyForGirls-6667770143/*.save:
+      tags:
+      - save
+      when:
+      - os: linux
+    <home>/.renpy/MoneyForGirls-6667770143/persistent:
+      tags:
+      - config
+      when:
+      - os: linux
+    <home>/Library/RenPy/MoneyForGirls-6667770143/*.save:
+      tags:
+      - save
+      when:
+      - os: mac
+    <home>/Library/RenPy/MoneyForGirls-6667770143/persistent:
+      tags:
+      - config
+      when:
+      - os: mac
+    <winAppData>/RenPy/MoneyForGirls-6667770143/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winAppData>/RenPy/MoneyForGirls-6667770143/persistent:
+      tags:
+      - config
+      when:
+      - os: windows
+  id:
+    lutris: money-for-girls-amortized
+  steam:
+    id: 4833450
 Mongrel:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1078340.bin:
@@ -925343,6 +925451,8 @@ Ragdoll Runners:
   steam:
     id: 404820
 Rage:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_9200.bin:
       tags:
@@ -1116817,6 +1116927,10 @@ Sublevel Zero Redux:
       - os: windows
   gog:
     id: 1443519435
+  id:
+    lutris: sublevel-zero
+    steamExtra:
+    - 405460
   installDir:
     Sublevel Zero: {}
   launch:
