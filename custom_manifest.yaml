@@ -25352,6 +25352,11 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/Dejobaan Games/Aaaaa!/Aaaaa! Remastered Save.es3:
+      tags:
+      - config
+      when:
+      - os: windows
   registry:
     HKEY_CURRENT_USER/Software/Dejobaan Games/Aaaaa!:
       tags:
@@ -67467,6 +67472,11 @@ Anodyne:
       - save
       when:
       - os: windows
+    <home>/Library/Application Support/com.AnalgesicProductions.Anodyne2:
+      tags:
+      - save
+      when:
+      - os: mac
     <xdgConfig>/unity3d/Analgesic Productions LLC/Anodyne 2/config*.txt:
       tags:
       - config
@@ -67482,6 +67492,7 @@ Anodyne:
   id:
     gogExtra:
     - 1392236710
+    lutris: anodyne-2-return-to-dust
     steamExtra:
     - 1103230
   installDir:
@@ -113594,6 +113605,21 @@ Basement:
       - save
       when:
       - os: windows
+    <xdgConfig>/unity3d/Halfbus/Basement/Saves:
+      tags:
+      - save
+      when:
+      - os: linux
+    <xdgConfig>/unity3d/Halfbus/Basement/config.json:
+      tags:
+      - config
+      when:
+      - os: linux
+    <xdgConfig>/unity3d/Halfbus/Basement/prefs:
+      tags:
+      - config
+      when:
+      - os: linux
   gog:
     id: 1324265046
   installDir:
@@ -305334,6 +305360,7 @@ Defenders of Ardania:
       when:
       - store: steam
   id:
+    lutris: defenders-of-ardania
     steamExtra:
     - 200300
     - 200310
@@ -324962,6 +324989,8 @@ Dirt Bike Insanity:
   steam:
     id: 851940
 Dirt Town:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_5275590.bin:
       tags:
@@ -325017,6 +325046,8 @@ Dirt Town:
         store: steam
   id:
     lutris: dirt-town
+    steamExtra:
+    - 5471710
   installDir:
     Dirt Town: {}
   launch:
@@ -566561,10 +566592,11 @@ Hotel Spring:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3/*.sav:
+    <home>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3:
+      tags:
+      - save
       when:
       - os: windows
-        store: steam
   installDir:
     Hotel Transylvania 3 Monsters Overboard: {}
   launch:
@@ -591537,6 +591569,8 @@ Indika:
     lutris: indika
     steamExtra:
     - 2786570
+    - 2789950
+    - 2789960
   installDir:
     INDIKA: {}
   launch:
@@ -741852,6 +741886,27 @@ Mindnight:
       - config
   steam:
     id: 667870
+Minds Beneath Us:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1610440.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1610440.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/BearBone/MindsBeneathUs/save:
+      tags:
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 1610440
 Minds Eyes:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_519140.bin:
@@ -742080,6 +742135,8 @@ Mindustry:
       - config
       when:
       - os: windows
+  id:
+    flatpak: com.github.Anuken.Mindustry
   installDir:
     Mindustry: {}
   launch:
@@ -775248,6 +775305,12 @@ MySims Kingdom:
       when:
       - os: windows
         store: steam
+    <winLocalAppData>/Electronic Arts/MySimsKingdom/Steam/<storeUserId>/GameConfig.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+        store: steam
   installDir:
     MySims Kingdom: {}
   launch:
@@ -779783,6 +779846,12 @@ NBA 2K12:
       - save
       when:
       - store: steam
+    <winAppData>/2K Sports/NBA 2K12/Saves:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
   installDir:
     NBA 2K12: {}
   launch:
@@ -977753,6 +977822,7 @@ Rubinite:
       - store: steam
     <home>/AppData/LocalLow/Cup Dog Games/Rubinite/Release:
       tags:
+      - config
       - save
       when:
       - os: windows
@@ -985032,8 +985102,21 @@ S.T.A.L.K.E.R. 2:
   steam:
     id: 2427410
 S.T.O.R.M.:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3254260.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3254260.bin:
+      tags:
+      - save
+      when:
+      - store: steam
   gog:
     id: 1364612036
+  steam:
+    id: 3254260
 S.T.R.E.T.C.H.:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_859610.bin:
@@ -1005602,6 +1005685,7 @@ Sea of Solitude:
     id: 1225590
 Sea of Stars:
   cloud:
+    epic: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1244090.bin:
@@ -1388146,6 +1388230,12 @@ Yoltrund:
       - save
       when:
       - os: windows
+  id:
+    lutris: yomawari-lost-in-the-dark
+    steamExtra:
+    - 2134160
+    - 2134170
+    - 2183260
   installDir:
     Yomawari Lost in the Dark: {}
   launch:
