@@ -78800,8 +78800,6 @@ Arma Tactics:
       - save
       when:
       - os: linux
-  gog:
-    id: 1207658661
   id:
     lutris: arma-cold-war-assault
     steamExtra:
@@ -232796,6 +232794,8 @@ Colin McRae Rally (2014):
       - save
       when:
       - os: mac
+  id:
+    lutris: colin-mcrae-rally
   installDir:
     Colin McRae Rally: {}
   launch:
@@ -266859,6 +266859,8 @@ Cube Way 2:
   steam:
     id: 769280
 Cube World:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1128000.bin:
       tags:
@@ -266880,6 +266882,8 @@ Cube World:
       - config
       when:
       - os: windows
+  id:
+    lutris: cube-world
   installDir:
     Cube World: {}
   launch:
@@ -373990,6 +373994,24 @@ Eden's Frontier:
     lutris: edens-frontier
   steam:
     id: 3397010
+Eden's Guardian:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2589980.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2589980.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    lutris: edens-guardian
+    steamExtra:
+    - 2640060
+  steam:
+    id: 2589980
 'Eden''s Ritter: Paladins of Ecstasy':
   cloud:
     steam: true
@@ -830796,6 +830818,8 @@ Operation Desert Road:
       - config
       when:
       - os: windows
+  id:
+    lutris: operation-flashpoint-red-river
   installDir:
     Operation Flashpoint Red River: {}
   launch:
@@ -1119887,6 +1119911,11 @@ Sulfur:
       - save
       when:
       - os: windows
+    <home>/AppData/LocalLow/Perfect Random/Sulfur/*.sss:
+      tags:
+      - save
+      when:
+      - os: windows
   id:
     lutris: sulfur
     steamExtra:
@@ -1224684,6 +1224713,8 @@ The Room Two:
       - save
       when:
       - os: windows
+  id:
+    lutris: the-room-vr-a-dark-matter
   installDir:
     The Room VR: {}
   registry:
@@ -1232646,8 +1232677,6 @@ The Survey:
   steam:
     id: 718530
 The Survivalists:
-  cloud:
-    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_897450.bin:
       tags:
@@ -1232659,11 +1232688,10 @@ The Survivalists:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/Team17 Digital Ltd_/The Survivalists:
-      tags:
-      - save
+    <home>/AppData/LocalLow/Team17 Digital Ltd_/The Survivalists/**/*.sav:
       when:
       - os: windows
+        store: steam
   installDir:
     The Survivalists: {}
   steam:
@@ -1329528,13 +1329556,12 @@ Vital Shell:
       - save
       when:
       - store: steam
-    <winAppData>/Vital Shell/*.res:
+    <winAppData>/Vital Shell:
+      tags:
+      - config
+      - save
       when:
-      - store: steam
-    <xdgData>/Vital Shell/*.res:
-      when:
-      - os: linux
-        store: steam
+      - os: windows
   id:
     lutris: vital-shell
     steamExtra:
