@@ -61200,6 +61200,20 @@ Ananias Roguelike:
         store: steam
   steam:
     id: 372080
+Ananta:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4814120.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4814120.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4814120
 Anarchy Arcade:
   cloud:
     steam: true
@@ -114587,16 +114601,6 @@ Batla:
     origin: true
     steam: true
   files:
-    <base>/../../../appcache/stats/UserGameStatsSchema_35010.bin:
-      tags:
-      - save
-      when:
-      - store: steam
-    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_35010.bin:
-      tags:
-      - save
-      when:
-      - store: steam
     <home>/Library/Application Support/Feral Interactive/Batman Arkham City GOTY/Save Data:
       tags:
       - save
@@ -114635,15 +114639,6 @@ Batla:
     - 35020
     - 35060
     - 35140
-  installDir:
-    Batman Arkham Asylum: {}
-  launch:
-    <base>/Binaries/BmLauncher.exe:
-    - when:
-      - store: steam
-      workingDir: <base>/Binaries
-  steam:
-    id: 35010
 'Batman: Arkham City':
   cloud:
     gog: true
@@ -121227,6 +121222,10 @@ Beach Body Bros:
       - store: steam
   installDir:
     Beach Body Bros: {}
+  registry:
+    HKEY_CURRENT_USER/Software/Gentle Manhands/Beach Body Bros:
+      tags:
+      - config
   steam:
     id: 1157920
 Beach Bounce:
@@ -179934,6 +179933,10 @@ Button Tales:
       - store: steam
   installDir:
     BUTTS: {}
+  registry:
+    HKEY_CURRENT_USER/Software/Tyler Hurd/BUTTS:
+      tags:
+      - config
   steam:
     id: 439260
 Buy Low Sell High:
@@ -244420,6 +244423,9 @@ Control:
     id: 2049187585
   id:
     lutris: control
+    steamExtra:
+    - 1538740
+    - 1538741
   installDir:
     Control: {}
   launch:
@@ -295965,6 +295971,11 @@ Deadlock:
       - config
       when:
       - store: steam
+    <root>/userdata/<storeUserId>/1422450/remote:
+      tags:
+      - config
+      when:
+      - store: steam
   id:
     lutris: deadlock--2
   steam:
@@ -302126,6 +302137,7 @@ Deck Hunter:
     id: 905490
 Deck of Ashes:
   cloud:
+    gog: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1016730.bin:
@@ -302142,6 +302154,23 @@ Deck of Ashes:
       when:
       - os: windows
         store: steam
+  gog:
+    id: 2002194845
+  id:
+    gogExtra:
+    - 1578607546
+    - 1581686018
+    - 1698407297
+    - 1800709708
+    - 2116243002
+    steamExtra:
+    - 1066120
+    - 1066121
+    - 1066122
+    - 1155280
+    - 1337470
+    - 1337490
+    - 1684600
   installDir:
     Deck of Ashes: {}
   launch:
@@ -352418,6 +352447,26 @@ Drive Switch Evade:
       - store: steam
   steam:
     id: 881980
+'Drive UP: Together':
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4058120.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4058120.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  id:
+    steamExtra:
+    - 4749350
+    - 5565140
+  steam:
+    id: 4058120
 Drive for Your Life:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1053650.bin:
@@ -601610,6 +601659,11 @@ Intrusion 2:
       - save
       when:
       - store: steam
+    <winDocuments>/intrusion2:
+      tags:
+      - save
+      when:
+      - os: windows
   id:
     lutris: intrusion-2
     steamExtra:
@@ -608083,6 +608137,10 @@ It's Spring Again:
       - bit: 64
         os: linux
         store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/BabaYaga/It's Spring Again:
+      tags:
+      - config
   steam:
     id: 434210
 It's Too Rainy Day:
@@ -626802,6 +626860,16 @@ Kards:
       - save
       when:
       - store: steam
+    <winLocalAppData>/kards/Saved/Config/Windows/GameUserSettings.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+    <winLocalAppData>/kards/Saved/SaveGames:
+      tags:
+      - config
+      when:
+      - os: windows
   installDir:
     KARDS: {}
   launch:
@@ -745102,6 +745170,11 @@ Minion Masters:
       - save
       when:
       - store: steam
+    <base>/muted.txt:
+      tags:
+      - config
+      when:
+      - os: windows
     <root>/userdata/<storeUserId>/489520/remote/deckSavings:
       tags:
       - save
@@ -887832,7 +887905,13 @@ Port Royale 4:
     id: 1782765325
   id:
     gogExtra:
+    - 1350128401
+    - 1729389276
     - 2106346549
+    - 2116299456
+    steamExtra:
+    - 1287820
+    - 1521130
   installDir:
     Port Royale 4: {}
   launch:
@@ -924869,6 +924948,40 @@ Radiator 2:
     - when:
       - os: windows
         store: steam
+  registry:
+    'HKEY_CURRENT_USER/Software/Robert Yang/Radiator 2: Anniversary Edition':
+      tags:
+      - config
+  steam:
+    id: 385370
+Radiator Forever:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_385370.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_385370.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  installDir:
+    Radiator 2: {}
+  launch:
+    <base>/radiator2_steam_linux.x64:
+    - when:
+      - bit: 64
+        os: linux
+        store: steam
+    <base>/radiator2_steam_mac-osx.app:
+    - when:
+      - os: mac
+        store: steam
+    <base>/radiator2_steam_windows.exe:
+    - when:
+      - os: windows
+        store: steam
   steam:
     id: 385370
 Radical Dungeon Sweeper:
@@ -927321,6 +927434,8 @@ Railgrade:
       - os: windows
   gog:
     id: 1561070414
+  id:
+    lutris: railgrade
   installDir:
     Railgrade: {}
   launch:
@@ -1081309,6 +1081424,8 @@ Spice & Wolf VR:
       - save
       when:
       - store: steam
+  id:
+    lutris: spice-and-wolf-vr
   installDir:
     Spice_and_Wolf_VR: {}
   steam:
@@ -1081327,6 +1081444,8 @@ Spice & Wolf VR 2:
       - save
       when:
       - store: steam
+  id:
+    lutris: spice-and-wolf-vr-2
   installDir:
     Spice&Wolf VR2: {}
   steam:
@@ -1140343,6 +1140462,22 @@ Swoon! Earth Escape:
         store: steam
   steam:
     id: 1673460
+'Sword & Fairy: The Twin Blades':
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4454130.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4454130.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4454130
 Sword 'N' Board:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_425230.bin:
@@ -1158551,6 +1158686,12 @@ Teacup:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/Smarto Club/Teacup:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
   id:
     steamExtra:
     - 1527570
@@ -1203305,6 +1203446,13 @@ The Lab:
       - os: windows
   installDir:
     The Lab: {}
+  registry:
+    HKEY_CURRENT_USER/Software/Valve/Secret Shop:
+      tags:
+      - config
+    HKEY_CURRENT_USER/Software/Valve/TheLab:
+      tags:
+      - config
   steam:
     id: 450390
 The Labyrinth:
@@ -1208441,6 +1208589,18 @@ The Legend of Viccess:
       - os: linux
 'The Legend of Zelda: Ocarina of Time (Ship of Harkinian/unofficial PC port)':
   alias: 'The Legend of Zelda: Ocarina of Time (Ship of Harkinian)'
+'The Legend of Zelda: Twilight Princess (Courage Reborn)':
+  files:
+    <base>/config.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/saves:
+      tags:
+      - save
+      when:
+      - os: windows
 'The Legend of Zelda: Twilight Princess (Dusk)':
   alias: 'The Legend of Zelda: Twilight Princess (Dusklight)'
 'The Legend of Zelda: Twilight Princess (Dusklight)':
@@ -1343181,6 +1343341,8 @@ Warhalla:
   steam:
     id: 1253190
 'Warhammer 40,000: Dark Heresy':
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_3710600.bin:
       tags:
