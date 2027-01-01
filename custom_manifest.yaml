@@ -68228,6 +68228,7 @@ Another Brick in the Mall:
     id: 521150
 Another Crab's Treasure:
   cloud:
+    epic: true
     steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1887840.bin:
@@ -197452,6 +197453,22 @@ Castle of no Escape 2:
         store: steam
   steam:
     id: 542350
+Castle of the Winds (2026):
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_4313160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_4313160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 4313160
 Castle on the Coast:
   cloud:
     gog: true
@@ -388048,6 +388065,11 @@ Energy Shock:
       - save
       when:
       - store: steam
+    <home>/AppData/LocalLow/OdinGameStudio/Enforcer/DATA_Config/pcconfig.xml:
+      tags:
+      - config
+      when:
+      - os: windows
     <home>/AppData/LocalLow/OdinGameStudio/Enforcer/DATA_Saves/PROFILE*.xml:
       tags:
       - save
@@ -1018910,6 +1018932,11 @@ Shadowrun Returns:
       - config
       when:
       - os: linux
+    <home>/Library/Application Support/Harebrained Schemes/Shadowrun Hong Kong/Saves:
+      tags:
+      - save
+      when:
+      - os: mac
     <root>/userdata/<storeUserId>/346940/remote/saves:
       tags:
       - save
@@ -1018927,6 +1018954,9 @@ Shadowrun Returns:
     - 1234611193
     - 1439900139
     - 1440061546
+    lutris: shadowrun-hong-kong
+    steamExtra:
+    - 395260
   installDir:
     Shadowrun Hong Kong: {}
   launch:
