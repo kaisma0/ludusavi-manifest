@@ -14585,6 +14585,8 @@ A Game About:
   steam:
     id: 927990
 A Game About Digging A Hole:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_3244220.bin:
       tags:
@@ -21076,6 +21078,8 @@ A.W.O.L.:
       when:
       - os: windows
       - os: linux
+  id:
+    lutris: awol
   installDir:
     AWOL: {}
   launch:
@@ -25354,7 +25358,7 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
       - store: steam
     <home>/AppData/LocalLow/Dejobaan Games/Aaaaa!/Aaaaa! Remastered Save.es3:
       tags:
-      - config
+      - save
       when:
       - os: windows
   registry:
@@ -52112,6 +52116,30 @@ Alisa:
       - config
   steam:
     id: 1335530
+Alisa Quest:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1148360.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1148360.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/www/save/file*.rpgsave:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/www/save/global.rpgsave:
+      tags:
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 1148360
 'Alisa: The Parting':
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_3547910.bin:
@@ -56307,7 +56335,6 @@ Am I Nima:
 Amairo Chocolate:
   cloud:
     gog: true
-    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1238680.bin:
       tags:
@@ -56333,6 +56360,20 @@ Amairo Chocolate:
         store: steam
   steam:
     id: 1238680
+Amairo Chocolate 2:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2022290.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2022290.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 2022290
 Amalgam:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1389950.bin:
@@ -59730,7 +59771,7 @@ Among Us:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/Innersloth/Among Us:
+    <home>/AppData/LocalLow/Innersloth/Among Us/*.amogus:
       tags:
       - config
       when:
@@ -59738,6 +59779,11 @@ Among Us:
     <home>/AppData/LocalLow/Innersloth/Among Us/playerStats3:
       tags:
       - save
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/Innersloth/Among Us/twitch:
+      tags:
+      - config
       when:
       - os: windows
     <winLocalAppData>/Packages/Innersloth.AmongUs_fw5x688tam7rm/SystemAppData/wgs:
@@ -67836,6 +67882,22 @@ Anomaly Korea:
         store: steam
   steam:
     id: 251530
+Anomaly President:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3156330.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3156330.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 3156330
 Anomaly Warzone Earth:
   cloud:
     steam: true
@@ -85738,8 +85800,8 @@ Assassin's Creed III Remastered:
       tags:
       - save
       when:
-      - os: windows
-        store: uplay
+      - store: steam
+      - store: uplay
     <winDocuments>/Assassin's Creed III Remaster:
       tags:
       - config
@@ -135736,6 +135798,8 @@ Bionic Commando Rearmed:
       - save
       when:
       - os: windows
+  id:
+    lutris: bionic-commando-rearmed
   installDir:
     Bionic Commando Rearmed: {}
   launch:
@@ -148774,6 +148838,8 @@ Blood:
   steam:
     id: 413710
 Blood 'n Bikinis:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_596200.bin:
       tags:
@@ -167311,6 +167377,35 @@ Breakout (2000):
     HKEY_LOCAL_MACHINE/SOFTWARE/WOW6432Node/Atari/Breakout/Setup:
       tags:
       - config
+Breakout 13:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2095300.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2095300.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <root>/userdata/<storeUserId>/2095300/remote/plot.sav:
+      tags:
+      - save
+      when:
+      - store: steam
+    <root>/userdata/<storeUserId>/2095300/remote/setting.sav:
+      tags:
+      - config
+      when:
+      - store: steam
+  id:
+    steamExtra:
+    - 2099930
+  steam:
+    id: 2095300
 Breakout Beyond:
   cloud:
     epic: true
@@ -179577,6 +179672,8 @@ Butcher:
   steam:
     id: 474210
 Butcher's Creek:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2512560.bin:
       tags:
@@ -179588,9 +179685,25 @@ Butcher's Creek:
       - save
       when:
       - store: steam
-    <base>/saves/*.*:
+    <base>/saves:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: windows
+    <base>/settings.ini:
+      tags:
+      - config
+      when:
+      - os: windows
+  gog:
+    id: 2034344835
+  id:
+    gogExtra:
+    - 2095120106
+    lutris: butchers-creek
+    steamExtra:
+    - 3144590
+    - 3437740
   installDir:
     Butcher's Creek: {}
   launch:
@@ -197467,6 +197580,11 @@ Castle of the Winds (2026):
       - save
       when:
       - store: steam
+    <base>/Saves/*.cwg:
+      tags:
+      - save
+      when:
+      - os: windows
   steam:
     id: 4313160
 Castle on the Coast:
@@ -211178,6 +211296,20 @@ Child of the Wind:
     Child of the Wind: {}
   steam:
     id: 490040
+Childhood Friends:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1549160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1549160.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 1549160
 Children of Apollo:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_652040.bin:
@@ -292827,6 +292959,8 @@ Dead Island 2:
   steam:
     id: 222900
 'Dead Island: Retro Revenge':
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_337360.bin:
       tags:
@@ -295995,6 +296129,10 @@ Deadlock:
       - store: steam
   id:
     lutris: deadlock--2
+  registry:
+    HKEY_CURRENT_USER/Software/Valve/Citadel:
+      tags:
+      - config
   steam:
     id: 1422450
 Deadlock (2016):
@@ -321789,6 +321927,27 @@ Dig Dog:
         store: steam
   steam:
     id: 655380
+Dig Island:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3919360.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3919360.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winLocalAppData>/GraveLayer/Saved/SaveGames:
+      tags:
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 3919360
 Dig It! - A Digger Simulator:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_311910.bin:
@@ -326235,39 +326394,12 @@ Discounty:
       - save
       when:
       - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save0.json:
+    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty:
+      tags:
+      - config
+      - save
       when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save1.json:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save2.json:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4SaveState.json:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save0.json:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save1.json:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save2.json:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData0.json:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData1.json:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData2.json:
-      when:
-      - store: steam
-    <home>/AppData/LocalLow/Crinkle Cut Games/Discounty/synched.json:
-      when:
-      - store: steam
+      - os: windows
   gog:
     id: 1078493913
   installDir:
@@ -345468,6 +345600,9 @@ Dragon's Dogma 2:
       - save
       when:
       - store: steam
+  id:
+    steamExtra:
+    - 2593290
   installDir:
     Dragons Dogma 2: {}
   launch:
@@ -380343,6 +380478,11 @@ Elite Escape:
       - save
       when:
       - store: steam
+    <base>/Saves:
+      tags:
+      - save
+      when:
+      - os: windows
   gog:
     id: 1663498890
   id:
@@ -388747,6 +388887,9 @@ Enshrouded:
       - save
       when:
       - store: steam
+  id:
+    steamExtra:
+    - 4951850
   installDir:
     Enshrouded: {}
   launch:
@@ -435264,6 +435407,61 @@ Finding Paradise:
         store: steam
   steam:
     id: 337340
+Finding Paradise (16:9 remaster):
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_337340.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_337340.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Serenity Forge/Finding Paradise/Savegame?.dat:
+      tags:
+      - save
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/Serenity Forge/Finding Paradise/UserSettings.dat:
+      tags:
+      - config
+      when:
+      - os: windows
+  id:
+    steamExtra:
+    - 770780
+    - 1028530
+  installDir:
+    Finding Paradise: {}
+  launch:
+    <base>/Finding Paradise/Finding Paradise.exe:
+    - when:
+      - os: windows
+        store: steam
+      workingDir: <base>/Finding Paradise
+    <base>/FindingParadise.app/Contents/MacOS/steamshim_parent:
+    - arguments: FindingParadise.app/Contents/MacOS/mkxp
+      when:
+      - os: mac
+        store: steam
+    <base>/steamshim/parent.amd64:
+    - arguments: ./FindingParadise.amd64
+      when:
+      - bit: 64
+        os: linux
+        store: steam
+    <base>/steamshim/parent.x86:
+    - arguments: ./FindingParadise.x86
+      when:
+      - bit: 32
+        os: linux
+        store: steam
+  steam:
+    id: 337340
 Finding Teddy:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_259600.bin:
@@ -463304,6 +463502,8 @@ Frostage:
       - save
       when:
       - os: windows
+  id:
+    lutris: frostbite-deadly-climate
   installDir:
     FROSTBITE Deadly Climate: {}
   launch:
@@ -464494,6 +464694,22 @@ Frutakia 2:
         store: steam
   steam:
     id: 755220
+Frutiger Home:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_3935530.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_3935530.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  steam:
+    id: 3935530
 Fuck Putin:
   cloud:
     steam: true
@@ -476536,6 +476752,8 @@ Ganbatte:
   steam:
     id: 691680
 Gang Beasts:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_285900.bin:
       tags:
@@ -555167,6 +555385,7 @@ Higurashi When They Cry Hou - Ch.8 Matsuribayashi:
 Higurashi When They Cry Hou - Rei:
   cloud:
     gog: true
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1941110.bin:
       tags:
@@ -567041,6 +567260,29 @@ Hotshot Racing:
         store: steam
   steam:
     id: 609920
+"Hot\u201CSento Girls\u201Dand love":
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1934180.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1934180.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/savedata:
+      tags:
+      - save
+      when:
+      - os: windows
+  gog:
+    id: 1597557981
+  steam:
+    id: 1934180
 Houdini Redux:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1086900.bin:
@@ -581838,6 +582080,7 @@ IXION:
   gog:
     id: 2014295976
   id:
+    lutris: ixion--1
     steamExtra:
     - 1869380
     - 2115940
@@ -584061,6 +584304,42 @@ Idol Showdown:
       - config
   steam:
     id: 1742020
+IdolDays:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1576130.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1576130.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/savedata/save*.dat:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/savedata/save*.png:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/savedata/saveg.dat:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/savedata/system.dat:
+      tags:
+      - config
+      when:
+      - os: windows
+  gog:
+    id: 1527570882
+  steam:
+    id: 1576130
 Idols of Ash:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4450800.bin:
@@ -651573,7 +651852,7 @@ Laika 2.0:
         store: steam
   steam:
     id: 675140
-'Laika: Aged through Blood':
+'Laika: Aged Through Blood':
   cloud:
     gog: true
     steam: true
@@ -651589,14 +651868,18 @@ Laika 2.0:
       when:
       - store: steam
     <home>/AppData/LocalLow/Brainwash Gang/Laika_ Aged through Blood/saves/*.lk:
+      tags:
+      - save
       when:
       - os: windows
-        store: steam
   gog:
     id: 1111605612
   id:
     gogExtra:
     - 1508160371
+    lutris: laika-aged-through-blood
+    steamExtra:
+    - 2478170
   installDir:
     Laika - Aged Through Blood: {}
   launch:
@@ -666475,6 +666758,32 @@ Lessons learned:
       - store: steam
   steam:
     id: 918030
+Lessons with Chii-chan:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1217570.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1217570.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <winDocuments>/orcsoft/lessons with chii-chan:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winDocuments>/orcsoft/lessons with chii-chan/datasc.ksd:
+      tags:
+      - config
+      when:
+      - os: windows
+  gog:
+    id: 1424863008
+  steam:
+    id: 1217570
 Let Hawaii Happen VR:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_534460.bin:
@@ -690521,6 +690830,32 @@ Loveless cat:
       - store: steam
   steam:
     id: 946190
+"Lovelorn Sanatorium\u2160":
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2078780.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2078780.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    "<home>/AppData/LocalLow/DSGame/Lovelorn Sanatorium \u2160/SaveData":
+      tags:
+      - save
+      when:
+      - os: windows
+  id:
+    steamExtra:
+    - 2126820
+  registry:
+    "HKEY_CURRENT_USER/Software/DSGame/Lovelorn Sanatorium \u2160":
+      tags:
+      - config
+  steam:
+    id: 2078780
 Lovely Crush:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_2248580.bin:
@@ -741198,6 +741533,29 @@ Minako:
       - store: steam
   steam:
     id: 861010
+'Minako: Beloved Wife in the Countryside':
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2820940.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2820940.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/Save*.rvdata2:
+      tags:
+      - save
+      when:
+      - os: windows
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/Enterbrain/RGSS3:
+      tags:
+      - config
+  steam:
+    id: 2820940
 Minami Lane:
   cloud:
     steam: true
@@ -799537,6 +799895,13 @@ NieR Replicant:
     - 583993
     - 583994
     - 1017430
+    - 3514130
+    - 3514210
+    - 3514270
+    - 3514280
+    - 3514300
+    - 3518710
+    - 4267420
   installDir:
     NieRAutomata: {}
   launch:
@@ -820447,6 +820812,25 @@ Office lovers:
         store: steam
   steam:
     id: 649730
+Officescape:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1678960.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1678960.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/b3boys/OFFICESCAPE:
+      tags:
+      - config
+      - save
+  steam:
+    id: 1678960
 Offroad Mania:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1222040.bin:
@@ -902009,6 +902393,8 @@ Project OutFox:
   steam:
     id: 1751820
 Project P.I.T.T.:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_4026250.bin:
       tags:
@@ -907372,6 +907758,8 @@ Pulut Adventure:
   steam:
     id: 385220
 Pummel Party:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_880940.bin:
       tags:
@@ -925004,6 +925392,10 @@ Radiator Forever:
     - when:
       - os: windows
         store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/RobertYang/RadiatorForever:
+      tags:
+      - config
   steam:
     id: 385370
 Radical Dungeon Sweeper:
@@ -978621,6 +979013,7 @@ Rugby League Live 3:
       - os: windows
         store: steam
   id:
+    lutris: rugby-league-live-3
     steamExtra:
     - 312930
   installDir:
@@ -978650,6 +979043,8 @@ Rugby League Live 4:
       when:
       - os: windows
         store: steam
+  id:
+    lutris: rugby-league-live-4
   installDir:
     Rugby League Live 4: {}
   launch:
@@ -992462,6 +992857,136 @@ Sakura Fantasy Chapter 1:
         store: steam
   steam:
     id: 375200
+Sakura Forest Girls:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1524650.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1524650.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/game/saves/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/game/saves/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+    <winAppData>/RenPy/SakuraForestGirls-1564659446/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winAppData>/RenPy/SakuraForestGirls-1564659446/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 1524650
+Sakura Forest Girls 2:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1630490.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1630490.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/game/saves/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/game/saves/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+    <home>/.renpy/SakuraForestGirls2-1564659446/*.save:
+      tags:
+      - save
+      when:
+      - os: linux
+    <home>/.renpy/SakuraForestGirls2-1564659446/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: linux
+    <winAppData>/RenPy/SakuraForestGirls2-1564659446/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winAppData>/RenPy/SakuraForestGirls2-1564659446/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 1630490
+Sakura Forest Girls 3:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1665210.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1665210.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/game/saves/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <base>/game/saves/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+    <home>/.renpy/SakuraForestGirls3-1564659446/*.save:
+      tags:
+      - save
+      when:
+      - os: linux
+    <home>/.renpy/SakuraForestGirls3-1564659446/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: linux
+    <winAppData>/RenPy/SakuraForestGirls3-1564659446/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winAppData>/RenPy/SakuraForestGirls3-1564659446/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 1665210
 Sakura Fox Adventure:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1157640.bin:
@@ -992574,6 +993099,55 @@ Sakura Gozen:
       - store: steam
   steam:
     id: 3800850
+Sakura Gym Girls:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_2017640.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_2017640.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/game/saves/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+      - os: linux
+    <base>/game/saves/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+      - os: linux
+    <home>/.renpy/SakuraGymGirls-1564659446/*.save:
+      tags:
+      - save
+      when:
+      - os: linux
+    <home>/.renpy/SakuraGymGirls-1564659446/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: linux
+    <winAppData>/RenPy/SakuraGymGirls-1564659446/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winAppData>/RenPy/SakuraGymGirls-1564659446/persistent:
+      tags:
+      - config
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 2017640
 Sakura Knight:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_1209330.bin:
@@ -1158828,7 +1159402,37 @@ Team Fortress 2:
       - save
       when:
       - store: steam
+    <base>/tf/*.dem:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/tf/*config.vdf:
+      tags:
+      - config
+      when:
+      - store: steam
     <base>/tf/cfg:
+      tags:
+      - config
+      when:
+      - store: steam
+    <base>/tf/demos:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/tf/replay:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/tf/trainingprogress.txt:
+      tags:
+      - save
+      when:
+      - store: steam
+    <root>/userdata/<storeUserId>/440/remote:
       tags:
       - config
       when:
@@ -1158866,6 +1159470,10 @@ Team Fortress 2:
       - bit: 64
         os: windows
         store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Valve/Source/tf/Settings:
+      tags:
+      - config
   steam:
     id: 440
 Team Fortress 2 Classic:
@@ -1191068,22 +1191676,12 @@ The Finals:
       - save
       when:
       - store: steam
-    <winLocalAppData>/Discovery/Saved/Config/WindowsClient:
+    <winLocalAppData>/Discovery/Saved:
       tags:
       - config
       when:
       - os: windows
-    <winLocalAppData>/Discovery/Saved/SaveGames:
-      tags:
-      - config
-      when:
-      - os: windows
-    <winLocalAppData>/Discovery_Entrophy/Saved/Config/WindowsClient:
-      tags:
-      - config
-      when:
-      - os: windows
-    <winLocalAppData>/Discovery_Entrophy/Saved/SaveGames:
+    <winLocalAppData>/Discovery_Entrophy/Saved:
       tags:
       - config
       when:
@@ -1216359,6 +1216957,20 @@ The Neverhood:
     HKEY_LOCAL_MACHINE/SOFTWARE/DreamWorks Interactive/Neverhood/Saved Games:
       tags:
       - save
+The New Adventures of Zak McKracken:
+  files:
+    <base>/acsetup.cfg:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/agssave.*:
+      tags:
+      - save
+      when:
+      - os: windows
+  id:
+    lutris: the-new-adventures-of-zak-mckracken
 The New Adventures of the Time Machine:
   files:
     <base>/Save:
@@ -1262760,6 +1263372,8 @@ Tombo Breaker VR:
   steam:
     id: 778270
 Tomboys Need Love Too!:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_628920.bin:
       tags:
@@ -1267962,6 +1268576,56 @@ Touhou Blooming Chaos 2:
         store: steam
   steam:
     id: 1260810
+Touhou Blooming Soul:
+  cloud:
+    steam: true
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1970030.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1970030.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.fow:
+      tags:
+      - save
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.json:
+      tags:
+      - config
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.save:
+      tags:
+      - save
+      when:
+      - os: windows
+    <home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/SettingData:
+      tags:
+      - config
+      when:
+      - os: windows
+    <home>/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.fow:
+      tags:
+      - save
+      when:
+      - os: mac
+    <home>/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.save:
+      tags:
+      - save
+      when:
+      - os: mac
+  id:
+    lutris: touhou-blooming-soul
+    steamExtra:
+    - 4261310
+  steam:
+    id: 1970030
 Touhou Chaos of Black Loong:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_915130.bin:
@@ -1288912,6 +1289576,8 @@ Tsun-Tsun VR:
   steam:
     id: 867090
 Tsundere Idol:
+  cloud:
+    steam: true
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_795160.bin:
       tags:
@@ -1355520,21 +1356186,30 @@ Werewolf Voice - Party Game:
       - save
       when:
       - store: steam
-    <home>/.config/unity3d/Different Tales/Purgatory/Saves/*.json:
+    <home>/.config/unity3d/Different Tales/Purgatory/Saves:
+      tags:
+      - save
       when:
       - os: linux
-        store: steam
-    <home>/AppData/LocalLow/Different Tales/Purgatory/Saves/*.json:
+    <home>/AppData/LocalLow/Different Tales/Purgatory/Saves:
+      tags:
+      - save
       when:
       - os: windows
-        store: steam
-    <home>/Library/Application Support/Different Tales/Purgatory/Saves/*.json:
+    <home>/Library/Application Support/Different Tales/Purgatory/Saves:
+      tags:
+      - save
       when:
-      - store: steam
+      - os: mac
   gog:
     id: 1235178901
   id:
+    gogExtra:
+    - 1144409819
+    - 1376044607
     lutris: werewolf-the-apocalypse-purgatory
+    steamExtra:
+    - 2821430
   installDir:
     Purgatory: {}
   launch:
@@ -1403981,6 +1404656,30 @@ Zuma:
         store: steam
   steam:
     id: 3330
+Zuma Girls:
+  files:
+    <base>/../../../appcache/stats/UserGameStatsSchema_1808780.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/../../../appcache/stats/UserGameStats_<storeUserId>_1808780.bin:
+      tags:
+      - save
+      when:
+      - store: steam
+    <base>/ZuMaGirl_Data/Config.sav:
+      tags:
+      - config
+      when:
+      - os: windows
+    <base>/ZuMaGirl_Data/File_UserSaveData*.sav:
+      tags:
+      - save
+      when:
+      - os: windows
+  steam:
+    id: 1808780
 Zuma Legend VR:
   files:
     <base>/../../../appcache/stats/UserGameStatsSchema_935960.bin:
